@@ -1,0 +1,43 @@
+
+#----- Crustal grids
+See Figure 3 in Petersen et al., 2024 for the logic tree.
+
+There are a total of 6 spatial PDF models: 3 declustering methods and two smoothing kernals. These are in `active-crust/grid/grid-data` as CSV files.
+
+There are three rates. There are also two magnitudes, but the second alternative magnitude uses a tapered GR. The rates are in `active-crust/grid/mfd-map.json`. Actually, all the mag-recur info is in that json (a, b, mmin, mmax).
+
+There is no deformation model branch (i.e., geologic vs. geodetic) for crustal grids; that's only for crustal faults.
+
+
+
+
+
+nshm-alaska-3.0.1 sources and branches
+
+CRUSTAL
+  Faults
+    Single faults (77)   rate: ELLIOT, GEO
+                         mfd:  full-rupture, partial-rupture
+    Fault system         geologic, geodetic
+    Zones                Coast Shear Zone, Pamplona, Northern Alaska Range, Cook Inlet, Kodiak Shelf
+  Grid
+    declustering:        gk, nn, r85
+    smoothing:           adaptive, fixed
+    mfd:                 M1:R1, M1:R2, M1:R3, M2:R1, M2:R2, M2:R3
+
+INTERFACE
+  Faults (Aleutian Arc)
+    rupture size:        1-section, 2-sections, 3-sections
+    rate:                geologic, geodetic (geodetic only for 1-section)
+    width:               narrow, wide (geologic only)
+    mfd:                 M1, M2, M3, M4
+  Grid
+    hi-mag (M7-8):       uniform
+    lo-mag (M5-7):       gk, nn, r85  x  adaptive, fixed
+    mfd:                 M1:R1, M2:R2, M3:R3
+
+SLAB
+  Grid
+    declustering:        gk, nn, r85
+    smoothing:           adaptive, fixed
+    mfd:                 M1:R1, M2:R2, M3:R3
