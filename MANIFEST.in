@@ -20,3 +20,14 @@ include src/parserf_ak/data/RawData/nshm-alaska-v3.0.1/subduction/grid/grid-data
 include src/parserf_ak/data/RawData/nshm-alaska-v3.0.1/subduction/grid/grid-data/pdf-ak-interface-r85-fixed.csv
 include src/parserf_ak/data/RawData/nshm-alaska-v3.0.1/subduction/grid/grid-data/pdf-ak-interface-uniform.csv
 include src/parserf_ak/data/RawData/nshm-alaska-v3.0.1/subduction/grid/mfd-map.json
+include src/parserf_ak/data/DerivedData/nshm-alaska-v3.0.1/README.md
+include src/parserf_ak/data/DerivedData/nshm-alaska-v3.0.1/parent_id.csv
+include src/parserf_ak/data/DerivedData/nshm-alaska-v3.0.1/faults_crustal_data.csv
+include src/parserf_ak/data/DerivedData/nshm-alaska-v3.0.1/faults_crustal_gr.csv
+include src/parserf_ak/data/DerivedData/nshm-alaska-v3.0.1/faults_crustal_characteristic.csv
+include src/parserf_ak/data/DerivedData/nshm-alaska-v3.0.1/faults_crustal.geojson
+include src/parserf_ak/data/RawData/nshm-alaska-v3.0.1/active-crust/system/geologic/sections.geojson
+include src/parserf_ak/data/RawData/nshm-alaska-v3.0.1/active-crust/system/geologic/ruptures.csv
+include src/parserf_ak/data/RawData/nshm-alaska-v3.0.1/active-crust/system/geodetic/sections.geojson
+include src/parserf_ak/data/RawData/nshm-alaska-v3.0.1/active-crust/system/geodetic/ruptures.csv
+include src/parserf_ak/data/RawData/alaska.geojson

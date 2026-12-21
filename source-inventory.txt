@@ -8,6 +8,40 @@ There are three rates. There are also two magnitudes, but the second alternative
 
 There is no deformation model branch (i.e., geologic vs. geodetic) for crustal grids; that's only for crustal faults.
 
+#----- Crustal faults
+It's a mix of ERFs and classic faults.
+
+There are 77 classic faults. These are isolated faults with no connectivity. They are defined in separate geojson files. The definition includes key info: lat/lon; upper/lower depth; dip; rake; magnitude; and slip rate, in mm/yr, based on geodetic ("Elliot") and geologic ("Geo") deformation models.
+
+The ERF is the system ruptures.csv file. It is only for the Denali-Fairweather system, which contains 15 strike-slip faults: Denali, Totschunda, Fairweather and Queen Charlotte. There are different rupture.csv files for the geodetic and geologic models.
+
+None of the classic faults overlap with the ERF ruptures.
+
+The geologic/geodetic weight files are a little sloppy and mix keys, but that's okay. `active-crust/fault/rate-tree.json` is for the faults (it has the Elliot and Geo keys that match the geojsons). `active-crust/fault/system/source-tree.json` is for the erf system.
+
+The mfd for the classic faults is defined in `active-crust/fault/mfd-map.json`, similar to the grids. 50% weight on a GR and 50% weight on max mag (wesnousky) model. HOWEVER the mMax in here is a placeholder that is overridden by the magnitude in the geojson. Both GR and Single mMax are overridden. Aleatory variability and epistemic uncertainty are defined in `active-crustal/fault/mfd-config.json`. Both GR and Single have +/- 0.1 epistemic on mMax. GR has mMin 6.6. Single has ale var 0.12 mag units, nsig 2 (doubly truncated normal).
+
+The mfd for the system (ERF) is also 50% GR and 50% max mag (weights are incorporated in the rates in the ruptures.csv). It isn't an inversion like CONUS. This is stated on page 12 in the Powers paper (i.e., the system was modeled with full-rupture and partial rupture MFDS, just like the other crustal faults). There are headers in the ruptures.csv files flagging where each branch is captured; for example from the geologic file:
+
+  ┌──────────────────────────────────────┬────────┬────────────┐
+  │                Header                │  Rows  │ Magnitudes │
+  ├──────────────────────────────────────┼────────┼────────────┤
+  │ GR: mMin=6.50, mMax-epi=7.80, b=0.82 │ 16,163 │ 6.55–7.75  │
+  ├──────────────────────────────────────┼────────┼────────────┤
+  │ GR: mMin=6.50, mMax=7.90, b=0.82     │ 17,310 │ 6.55–7.85  │
+  ├──────────────────────────────────────┼────────┼────────────┤
+  │ GR: mMin=6.50, mMax+epi=8.00, b=0.82 │ 18,415 │ 6.55–7.95  │
+  ├──────────────────────────────────────┼────────┼────────────┤
+  │ CH: m-epi=7.8                        │ 12,681 │ 7.56–8.04  │
+  ├──────────────────────────────────────┼────────┼────────────┤
+  │ CH: m=7.9                            │ 12,229 │ 7.66–8.14  │
+  ├──────────────────────────────────────┼────────┼────────────┤
+  │ CH: m+epi=8.0                        │ 11,605 │ 7.76–8.24  │
+  └──────────────────────────────────────┴────────┴────────────┘
+
+
+
+
 
 
 

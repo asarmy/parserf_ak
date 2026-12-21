@@ -1,0 +1,93 @@
+parent_id,parent_name,parent_name2,source
+4000,Denali (Holitna),Denali (Holitna),single
+4001,Denali (Boss Creek),Denali West,system
+4002,Denali (west),Denali West,system
+4003,"Denali (center, west)",Denali West,system
+4004,"Denali (center, middle)",Denali West,system
+4005,"Denali (center, east)",Denali West,system
+4006,"Denali (east, north)",Denali East,system
+4007,"Denali (east, middle)",Denali East,system
+4008,"Denali (east, south)",Denali East,system
+4020,Totschunda,Totschunda - Connector,system
+4022,Connector (inferred),Totschunda - Connector,system
+4039,Fairweather (north),Fairweather North,system
+4040,Fairweather (south),Fairweather South - Queen Charlotte,system
+4041,Queen Charlotte (north),Fairweather South - Queen Charlotte,system
+4042,Queen Charlotte (center),Fairweather South - Queen Charlotte,system
+4043,Queen Charlotte (south),Fairweather South - Queen Charlotte,system
+4200,Camden Bay (west),Camden Bay (west),single
+4201,Kaktovik (west),Kaktovik (west),single
+4202,Camden Bay (east),Camden Bay (east),single
+4210,Kigluaik,Kigluaik,single
+4211,Purcell Mountains,Purcell Mountains,single
+4212,Dall Mountain,Dall Mountain,single
+4213,Pivot,Pivot,single
+4214,Bendeleben,Bendeleben,single
+4220,Tintina (Medicine Lake - Preacher),Tintina (Medicine Lake - Preacher),single
+4221,Iditarod - Nixon Fork (center),Iditarod - Nixon Fork (center),single
+4222,Iditarod - Nixon Fork (west),Iditarod - Nixon Fork (west),single
+4223,Kaltag,Kaltag,single
+4224,Iditarod - Nixon Fork (east),Iditarod - Nixon Fork (east),single
+4230,Northern Alaska Range,Northern Alaska Range,single
+4231,Billy Creek,Billy Creek,single
+4232,Kantishna Hills (north),Kantishna Hills (north),single
+4233,Minto Flats (north),Minto Flats (north),single
+4234,Minto Flats (south),Minto Flats (south),single
+4236,McLeod Creek,McLeod Creek,single
+4237,Kantishna Hills (south),Kantishna Hills (south),single
+4238,Peters Dome,Peters Dome,single
+4239,Chedotlothna,Chedotlothna,single
+4244,Cathedral Rapids,Cathedral Rapids,single
+4250,Granite Point,Granite Point,single
+4251,Lewis River,Lewis River,single
+4252,North Cook Inlet - SRS,North Cook Inlet - SRS,single
+4253,Broad Pass Thrust,Broad Pass Thrust,single
+4254,Susitna Glacier,Susitna Glacier,single
+4255,McCallum Creek,McCallum Creek,single
+4256,Pass Creek,Pass Creek,single
+4257,Bunco Lake,Bunco Lake,single
+4258,Bulchitna Lake,Bulchitna Lake,single
+4259,Kahiltna River,Kahiltna River,single
+4262,Castle Mountain,Castle Mountain,single
+4263,Bancas Point,Bancas Point,single
+4264,Gulf of Alaska,Gulf of Alaska,single
+4265,Cordova,Cordova,single
+4266,Kayak,Kayak,single
+4267,Icy Point,Icy Point,single
+4268,Cape Cleare,Cape Cleare,single
+4269,Bagley (west),Bagley (west),single
+4270,Narrow Cape,Narrow Cape,single
+4271,Chugach - St.Elias,Chugach - St.Elias,single
+4272,Suckling Hills,Suckling Hills,single
+4273,Malaspina,Malaspina,single
+4274,Yakutat Foothills,Yakutat Foothills,single
+4275,Ten Fathom,Ten Fathom,single
+4276,Ragged Mountain,Ragged Mountain,single
+4277,Bagley (east),Bagley (east),single
+4278,Etches,Etches,single
+4279,Montague Strait,Montague Strait,single
+4280,Hanning Bay,Hanning Bay,single
+4281,Foreland Thrust (Pamplona),Foreland Thrust (Pamplona),single
+4282,Transition,Transition,single
+4283,Foreland Thrust (Khitrov),Foreland Thrust (Khitrov),single
+4284,Patton Bay,Patton Bay,single
+4285,Esker Creek,Esker Creek,single
+4286,Boundary,Boundary,single
+4287,Rude River,Rude River,single
+4288,Bagley (middle),Bagley (middle),single
+4289,Atsaksovluk,Atsaksovluk,single
+4290,Middle Fork,Middle Fork,single
+4291,Decoeli Mountain,Decoeli Mountain,single
+4292,Council,Council,single
+4293,Stevens (west),Stevens (west),single
+4294,Stevens (east),Stevens (east),single
+4295,Natazhat,Natazhat,single
+4296,Bering Glacier,Bering Glacier,single
+4297,Paimute (west),Paimute (west),single
+4298,Paimute (east),Paimute (east),single
+4299,Purkeypile,Purkeypile,single
+4303,Kaktovik (east),Kaktovik (east),single
+4304,Marsh Creek,Marsh Creek,single
+4309,Ugak,Ugak,single
+4310,Kanuti,Kanuti,single
+4311,Chirikof,Chirikof,single
