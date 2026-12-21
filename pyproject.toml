@@ -12,9 +12,17 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
+    "geopandas>=1.2.1",
     "numpy>=1.26",
     "pandas",
     "pyproj",
+]
+
+[project.optional-dependencies]
+examples = [
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.7.0",
+    "matplotlib>=3.11.2",
 ]
 
 [dependency-groups]
