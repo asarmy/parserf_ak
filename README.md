@@ -1,5 +1,7 @@
 # parserf_ak
 
+[![PyPI version](https://img.shields.io/pypi/v/parserf-ak.svg)](https://pypi.org/project/parserf-ak/)
+
 **parserf_ak** gives structured, raw access to the USGS NSHM Alaska 2023 seismic source model. It
 loads the model files so downstream consumers (such as PSHA source-model builders) can apply their
 own logic. Five source types are supported:
