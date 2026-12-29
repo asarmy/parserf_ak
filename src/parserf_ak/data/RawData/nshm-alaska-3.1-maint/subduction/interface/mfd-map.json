@@ -1,0 +1,376 @@
+{
+  "yakataga-geologic-1": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.3210E-03, "m": 7.82 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.3210E-03, "m": 7.95 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.3210E-03, "m": 7.84 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.3210E-03, "m": 8.02 } }
+  ],
+  "pws-geologic-1": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6835E-03, "m": 8.76 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6835E-03, "m": 9.05 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6835E-03, "m": 8.64 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6835E-03, "m": 8.96 } }
+  ],
+  "kenai-geologic-1": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.2676E-03, "m": 8.39 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.2676E-03, "m": 8.62 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.2676E-03, "m": 8.33 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.2676E-03, "m": 8.60 } }
+  ],
+  "barren-geologic-1": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.2676E-03, "m": 8.14 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.2676E-03, "m": 8.33 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.2676E-03, "m": 8.11 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.2676E-03, "m": 8.34 } }
+  ],
+  "kodiak-geologic-1": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.6385E-03, "m": 8.53 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.6385E-03, "m": 8.78 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.6385E-03, "m": 8.44 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.6385E-03, "m": 8.73 } }
+  ],
+  "semidi-geologic-1": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 4.5045E-03, "m": 8.30 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 4.5045E-03, "m": 8.51 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 4.5045E-03, "m": 8.25 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 4.5045E-03, "m": 8.50 } }
+  ],
+  "shumagin-geologic-1": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.9412E-04, "m": 8.15 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.9412E-04, "m": 8.34 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.9412E-04, "m": 8.12 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.9412E-04, "m": 8.35 } }
+  ],
+  "sanak-geologic-1": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.0010E-03, "m": 8.25 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.0010E-03, "m": 8.46 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.0010E-03, "m": 8.21 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.0010E-03, "m": 8.45 } }
+  ],
+  "fox-geologic-1": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 4.7619E-03, "m": 8.37 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 4.7619E-03, "m": 8.60 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 4.7619E-03, "m": 8.31 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 4.7619E-03, "m": 8.57 } }
+  ],
+  "andreanof-geologic-1": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.0000E-03, "m": 8.25 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.0000E-03, "m": 8.46 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.0000E-03, "m": 8.21 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.0000E-03, "m": 8.46 } }
+  ],
+  "adak-geologic-1": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.0000E-03, "m": 8.22 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.0000E-03, "m": 8.43 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.0000E-03, "m": 8.19 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.0000E-03, "m": 8.43 } }
+  ],
+  "amchitka-geologic-1": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.0000E-03, "m": 8.13 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.0000E-03, "m": 8.31 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.0000E-03, "m": 8.10 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.0000E-03, "m": 8.33 } }
+  ],
+  "attu-geologic-1": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.0000E-03, "m": 8.24 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.0000E-03, "m": 8.45 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.0000E-03, "m": 8.20 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.0000E-03, "m": 8.44 } }
+  ],
+  "komandorski-geologic-1": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.0000E-03, "m": 8.26 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.0000E-03, "m": 8.47 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.0000E-03, "m": 8.22 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.0000E-03, "m": 8.46 } }
+  ],
+
+
+  "yakataga-geologic-2": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.3210E-03, "m": 7.82 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.3210E-03, "m": 7.95 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.3210E-03, "m": 7.84 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.3210E-03, "m": 8.02 } }
+  ],
+  "pws-geologic-2": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.4975E-04, "m": 8.76 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.4975E-04, "m": 9.05 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.4975E-04, "m": 8.64 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.4975E-04, "m": 8.96 } }
+  ],
+  "pws-kenai-geologic-2": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.1338E-03, "m": 8.91 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.1338E-03, "m": 9.23 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.1338E-03, "m": 8.77 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.1338E-03, "m": 9.12 } }
+  ],
+  "kenai-barren-kodiak-geologic-2": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.1338E-03, "m": 8.86 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.1338E-03, "m": 9.16 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.1338E-03, "m": 8.72 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.1338E-03, "m": 9.06 } }
+  ],
+  "barren-geologic-2": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.1338E-03, "m": 8.14 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.1338E-03, "m": 8.33 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.1338E-03, "m": 8.11 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.1338E-03, "m": 8.34 } }
+  ],
+  "kodiak-semidi-geologic-2": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.5038E-03, "m": 8.73 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.5038E-03, "m": 9.01 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.5038E-03, "m": 8.61 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.5038E-03, "m": 8.93 } }
+  ],
+  "semidi-geologic-2": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 3.0030E-03, "m": 8.30 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 3.0030E-03, "m": 8.51 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 3.0030E-03, "m": 8.25 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 3.0030E-03, "m": 8.50 } }
+  ],
+  "shumagin-geologic-2": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.9412E-04, "m": 8.15 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.9412E-04, "m": 8.34 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.9412E-04, "m": 8.12 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.9412E-04, "m": 8.35 } }
+  ],
+  "sanak-geologic-2": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.0010E-03, "m": 8.25 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.0010E-03, "m": 8.46 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.0010E-03, "m": 8.21 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.0010E-03, "m": 8.45 } }
+  ],
+  "fox-geologic-2": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.2624E-03, "m": 8.37 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.2624E-03, "m": 8.60 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.2624E-03, "m": 8.31 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.2624E-03, "m": 8.57 } }
+  ],
+  "fox-andreanof-geologic-2": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.5000E-03, "m": 8.62 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.5000E-03, "m": 8.88 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.5000E-03, "m": 8.52 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.5000E-03, "m": 8.82 } }
+  ],
+  "andreanof-adak-geologic-2": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.5000E-03, "m": 8.54 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.5000E-03, "m": 8.79 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.5000E-03, "m": 8.45 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.5000E-03, "m": 8.74 } }
+  ],
+  "adak-amchitka-geologic-2": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.5000E-03, "m": 8.48 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.5000E-03, "m": 8.72 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.5000E-03, "m": 8.40 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.5000E-03, "m": 8.68 } }
+  ],
+  "amchitka-attu-geologic-2": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.5000E-03, "m": 8.49 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.5000E-03, "m": 8.73 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.5000E-03, "m": 8.41 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.5000E-03, "m": 8.69 } }
+  ],
+  "attu-komandorski-geologic-2": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.5000E-03, "m": 8.55 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.5000E-03, "m": 8.81 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.5000E-03, "m": 8.46 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.5000E-03, "m": 8.75 } }
+  ],
+  "komandorski-geologic-2": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.5000E-03, "m": 8.26 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.5000E-03, "m": 8.47 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.5000E-03, "m": 8.22 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.5000E-03, "m": 8.46 } }
+  ],
+
+
+  "yakataga-geologic-3": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.3210E-03, "m": 7.82 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.3210E-03, "m": 7.95 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.3210E-03, "m": 7.84 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.3210E-03, "m": 8.02 } }
+  ],
+  "pws-geologic-3": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.4975E-04, "m": 8.76 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.4975E-04, "m": 9.05 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.4975E-04, "m": 8.64 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.4975E-04, "m": 8.96 } }
+  ],
+  "pws-kenai-barren-kodiak-geologic-3": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.1338E-03, "m": 9.11 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.1338E-03, "m": 9.40 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.1338E-03, "m": 8.94 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.1338E-03, "m": 9.32 } }
+  ],
+  "kenai-barren-kodiak-semidi-geologic-3": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.1338E-03, "m": 8.96 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.1338E-03, "m": 9.29 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.1338E-03, "m": 8.81 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.1338E-03, "m": 9.17 } }
+  ],
+  "kodiak-geologic-3": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 3.7092E-04, "m": 8.53 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 3.7092E-04, "m": 8.78 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 3.7092E-04, "m": 8.44 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 3.7092E-04, "m": 8.73 } }
+  ],
+  "semidi-geologic-3": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 3.3670E-03, "m": 8.30 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 3.3670E-03, "m": 8.51 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 3.3670E-03, "m": 8.25 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 3.3670E-03, "m": 8.50 } }
+  ],
+  "shumagin-geologic-3": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.9412E-04, "m": 8.15 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.9412E-04, "m": 8.34 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.9412E-04, "m": 8.12 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.9412E-04, "m": 8.35 } }
+  ],
+  "sanak-geologic-3": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.0010E-03, "m": 8.25 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.0010E-03, "m": 8.46 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.0010E-03, "m": 8.21 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.0010E-03, "m": 8.45 } }
+  ],
+  "fox-geologic-3": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 3.0960E-03, "m": 8.37 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 3.0960E-03, "m": 8.60 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 3.0960E-03, "m": 8.31 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 3.0960E-03, "m": 8.57 } }
+  ],
+  "fox-andreanof-adak-geologic-3": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6667E-03, "m": 8.76 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6667E-03, "m": 9.05 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6667E-03, "m": 8.64 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6667E-03, "m": 8.97 } }
+  ],
+  "andreanof-geologic-3": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6667E-03, "m": 8.25 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6667E-03, "m": 8.46 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6667E-03, "m": 8.21 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6667E-03, "m": 8.46 } }
+  ],
+  "andreanof-adak-amchitka-geologic-3": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6667E-03, "m": 8.68 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6667E-03, "m": 8.96 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6667E-03, "m": 8.57 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6667E-03, "m": 8.88 } }
+  ],
+  "adak-amchitka-attu-geologic-3": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6667E-03, "m": 8.68 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6667E-03, "m": 8.95 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6667E-03, "m": 8.57 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6667E-03, "m": 8.88 } }
+  ],
+  "attu-geologic-3": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6667E-03, "m": 8.24 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6667E-03, "m": 8.45 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6667E-03, "m": 8.20 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6667E-03, "m": 8.44 } }
+  ],
+  "amchitka-attu-komandorski-geologic-3": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6667E-03, "m": 8.69 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6667E-03, "m": 8.97 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6667E-03, "m": 8.58 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6667E-03, "m": 8.89 } }
+  ],
+  "komandorski-geologic-3": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 3.3333E-03, "m": 8.26 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 3.3333E-03, "m": 8.47 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 3.3333E-03, "m": 8.22 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 3.3333E-03, "m": 8.46 } }
+  ],
+
+
+  "yakataga-geodetic-1": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.4319E-02, "m": 7.42 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.1173E-02, "m": 7.49 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.0594E-02, "m": 7.50 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 7.0879E-03, "m": 7.62 } }
+  ],
+  "pws-geodetic-1": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.0732E-02, "m": 8.74 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 3.9729E-03, "m": 9.03 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6076E-02, "m": 8.62 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.3125E-03, "m": 8.95 } }
+  ],
+  "kenai-geodetic-1": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.0961E-02, "m": 8.17 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.0672E-02, "m": 8.37 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.3225E-02, "m": 8.15 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.0376E-02, "m": 8.38 } }
+  ],
+  "barren-geodetic-1": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.9875E-02, "m": 7.63 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.3720E-02, "m": 7.74 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6511E-02, "m": 7.69 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 9.8381E-03, "m": 7.84 } }
+  ],
+  "kodiak-geodetic-1": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.5463E-02, "m": 8.48 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 6.6261E-03, "m": 8.73 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.0168E-02, "m": 8.40 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 7.6543E-03, "m": 8.69 } }
+  ],
+  "semidi-geodetic-1": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6293E-02, "m": 8.17 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 8.3334E-03, "m": 8.36 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.7974E-02, "m": 8.14 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 8.0649E-03, "m": 8.37 } }
+  ],
+  "shumagin-geodetic-1": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 8.2346E-03, "m": 8.05 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 4.4991E-03, "m": 8.22 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 8.5348E-03, "m": 8.04 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 4.0762E-03, "m": 8.25 } }
+  ],
+  "sanak-geodetic-1": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.8402E-04, "m": 8.02 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 3.2425E-04, "m": 8.19 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.9618E-04, "m": 8.01 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.8909E-04, "m": 8.22 } }
+  ],
+  "fox-geodetic-1": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.7632E-02, "m": 8.03 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.5261E-02, "m": 8.20 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.8349E-02, "m": 8.02 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.3678E-02, "m": 8.23 } }
+  ],
+  "andreanof-geodetic-1": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 8.0677E-03, "m": 7.99 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 4.5475E-03, "m": 8.16 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 8.1187E-03, "m": 7.99 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 3.9935E-03, "m": 8.20 } }
+  ],
+  "adak-geodetic-1": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.5899E-02, "m": 8.13 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.3561E-02, "m": 8.31 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 2.7945E-02, "m": 8.10 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.2820E-02, "m": 8.33 } }
+  ],
+  "amchitka-geodetic-1": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.0129E-02, "m": 8.31 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 4.7708E-03, "m": 8.53 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.2080E-02, "m": 8.26 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.0137E-03, "m": 8.52 } }
+  ],
+  "attu-geodetic-1": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.0607E-02, "m": 8.42 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 4.7032E-03, "m": 8.66 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.3395E-02, "m": 8.35 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 5.2507E-03, "m": 8.62 } }
+  ],
+  "komandorski-geodetic-1": [
+    { "id": "M1", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6176E-02, "m": 8.00 } },
+    { "id": "M2", "weight": 0.25, "value": { "type": "SINGLE", "rate": 9.0707E-03, "m": 8.17 } },
+    { "id": "M3", "weight": 0.25, "value": { "type": "SINGLE", "rate": 1.6359E-02, "m": 8.00 } },
+    { "id": "M4", "weight": 0.25, "value": { "type": "SINGLE", "rate": 8.0074E-03, "m": 8.21 } }
+  ],
+
+
+  "aleutian-arc-narrow": [
+    { "id": "M1", "weight": 1.0, "value": { "type": "GR", "a": 4.9135, "b": 0.85, "mMin": 7.0, "mMax": 8.0, "Δm": 0.1 } }
+  ],
+  "aleutian-arc-wide": [
+    { "id": "M1", "weight": 1.0, "value": { "type": "GR", "a": 4.9135, "b": 0.85, "mMin": 7.0, "mMax": 8.0, "Δm": 0.1 } }
+  ]
+}

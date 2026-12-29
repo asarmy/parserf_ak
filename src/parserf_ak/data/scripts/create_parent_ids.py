@@ -2,11 +2,11 @@
 
 For each model data directory:
 - Read active-crust/system/*/sections.geojson and name each system parent-id from SYSTEM_NAMES,
-  because the section names are arm names shared by several parent ids; keep the arm name,
-  without its section index suffix like (0), as parent_name2
+  because the section names are arm names shared by several parent ids; that name is parent_name2,
+  and the arm name, without its section index suffix like (0), is parent_name
 - Read active-crust/fault/*.geojson, where each file is one parent fault and parent_name2 is the
   same as parent_name
-- Save parent_id, parent_name, parent_name2 and source as parent_id.csv in the corresponding
+- Save parent_id, parent_name, parent_name2, and source as parent_id.csv in the corresponding
   DerivedData subdirectory
 
 Usage
@@ -61,7 +61,7 @@ def system_parents(crust_dir: Path) -> pd.DataFrame:
     parents = pd.DataFrame(
         {
             "parent_id": sections["parent-id"],
-            "parent_name2": sections["name"].str.replace(r"\s*\(\d+\)\s*$", "", regex=True),
+            "parent_name": sections["name"].str.replace(r"\s*\(\d+\)\s*$", "", regex=True),
         }
     ).drop_duplicates()
 
@@ -69,7 +69,7 @@ def system_parents(crust_dir: Path) -> pd.DataFrame:
     if unnamed:
         raise ValueError(f"No name in SYSTEM_NAMES for system parent ids {unnamed}")
 
-    parents["parent_name"] = parents["parent_id"].map(SYSTEM_NAMES)
+    parents["parent_name2"] = parents["parent_id"].map(SYSTEM_NAMES)
     parents["source"] = "system"
     return parents[["parent_id", "parent_name", "parent_name2", "source"]]
 
@@ -107,7 +107,7 @@ def main() -> None:
             [single_parents(crust_dir), system_parents(crust_dir)], ignore_index=True
         ).sort_values("parent_id")
 
-        for column in ("parent_id", "parent_name"):
+        for column in ("parent_id", "parent_name2"):
             duplicates = parents.loc[parents[column].duplicated(), column].tolist()
             if duplicates:
                 raise ValueError(f"Duplicate {column} values: {duplicates}")

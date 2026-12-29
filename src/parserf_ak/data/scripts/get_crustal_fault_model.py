@@ -1,25 +1,30 @@
 """Build the derived crustal single-fault tables from the raw fault GeoJSON files.
 
-Reads the 77 files in RawData/nshm-alaska-v3.0.1/active-crust/fault/*.geojson and writes, into
-DerivedData/nshm-alaska-v3.0.1/:
-- faults_crustal_data.csv: geometry, slip rates and magnitudes, one row per fault
-- faults_crustal_gr.csv: Gutenberg-Richter MFD parameters and weight ("partial-rupture")
-- faults_crustal_characteristic.csv: characteristic MFD parameters and weight ("single-rupture")
-- faults_crustal.geojson: id, name and trace of each fault
+Reads the 77 files in RawData/nshm-alaska-3.1-maint/active-crust/fault/*.geojson and writes, into
+DerivedData/nshm-alaska-3.1-maint/:
+- faults_crustal_data.csv: geometry and slip rates, one row per fault
+- faults_crustal_gr.csv: Gutenberg-Richter ("partial-rupture") MFD parameters and weights, one row
+  per fault and magnitude branch (mag_id: low, pref, high)
+- faults_crustal_characteristic.csv: characteristic ("single-rupture") MFD parameters and weights,
+  one row per fault and magnitude branch
+- faults_crustal.geojson: id, name, and trace of each fault
 
-The nshmp-lib model's mfd-map.json, mfd-config.json and rate-tree.json are not read; the values
+The nshmp-lib model's mfd-map.json, mfd-config.json, and rate-tree.json are not read; the values
 they would supply are instead in the constants below.
 
-Notes
------
+- Slip rate is a property of the fault and is stored only in faults_crustal_data.csv. The MFD
+  files have no deformation_model column because their parameters are the same in both deformation
+  models.
+- wt_mfd is the weight of the GR or characteristic MFD, and wt_mag that of the magnitude branch.
 - The GR and characteristic branches follow nshmp-lib 1.7.22 (FaultRuptureSet.updateGr and
   hasEpistemic). For a fault with mag <= MMIN the engine replaces the PARTIAL branch with SINGLE at
-  the fault magnitude, so both branches are characteristic: wt_gr = 0, wt_char = 1.0 and mmin, b
-  and dm are NaN (11 faults).
-- The epistemic magnitudes (mag_low, mag_high) apply to every SINGLE branch, so they stay valid
-  for the characteristic branch even where mag_low < MMIN. The GR branch uses them only where
-  gr_epistemic is True, that is mag - DM/2 - MAG_UNC > MMIN. For MMIN < mag <= 6.65 the GR branch
-  is kept at WT_GR without epistemic branches (4 faults, including Chedotlothna).
+  the fault magnitude, so both branches are characteristic: the fault has no rows in the GR file
+  and wt_mfd = 1.0 in the characteristic file (11 faults).
+- The epistemic magnitudes (mag -/+ MAG_UNC) apply to every SINGLE branch, so they stay valid for
+  the characteristic branch even where mag - MAG_UNC < MMIN. The GR branch uses them only where
+  mag - DM/2 - MAG_UNC > MMIN. For MMIN < mag <= 6.65 the GR branch is kept at WT_GR with the pref
+  magnitude only, at wt_mag = 1.0 (4 faults, including Chedotlothna).
+- GR mmax is the magnitude of the branch.
 
 Gotchas
 -------
@@ -42,14 +47,14 @@ From the data directory:
 """
 
 import json
+import re
 from pathlib import Path
 
-import numpy as np
 import pandas as pd
 
-MODEL = "nshm-alaska-v3.0.1"
+MODEL = "nshm-alaska-3.1-maint"
 
-# Values the model keeps in mfd-map.json, mfd-config.json and rate-tree.json.
+# Values the model keeps in mfd-map.json, mfd-config.json, and rate-tree.json.
 MMIN = 6.5
 B_VALUE = 0.82
 DM = 0.1
@@ -58,7 +63,7 @@ WT_CHAR = 0.5
 SIG_M = 0.12
 N_SIG = 2
 MAG_UNC = 0.1
-MAG_WT_PREF, MAG_WT_LOW, MAG_WT_HIGH = 0.334, 0.333, 0.333
+MAG_WT_PREF, MAG_WT_LOW, MAG_WT_HIGH = 0.3334, 0.3333, 0.3333
 RND = 2
 
 
@@ -72,12 +77,10 @@ def read_features(fault_dir: Path) -> list[dict]:
 
 
 def data_table(features: list[dict]) -> pd.DataFrame:
-    """Return geometry, slip rates and magnitudes, one row per fault."""
+    """Return geometry and slip rates, one row per fault."""
     records = []
     for feature in features:
         props = feature["properties"]
-        # Three raw magnitudes are JSON numbers and the rest are strings; float() takes both.
-        mag = float(props["magnitude"])
         records.append(
             {
                 "id": feature["id"],
@@ -89,50 +92,94 @@ def data_table(features: list[dict]) -> pd.DataFrame:
                 "length_km": float(props["length"]),
                 "slip_rate_mm_yr_geodetic": props["rate-map"]["ELLIOT"]["rate"],
                 "slip_rate_mm_yr_geologic": props["rate-map"]["GEO"]["rate"],
-                "mag": mag,
-                "mag_low": round(mag - MAG_UNC, RND),
-                "mag_high": round(mag + MAG_UNC, RND),
-                "mag_wt_pref": MAG_WT_PREF,
-                "mag_wt_low": MAG_WT_LOW,
-                "mag_wt_high": MAG_WT_HIGH,
             }
         )
     return pd.DataFrame(records)
 
 
-def gr_table(data: pd.DataFrame) -> pd.DataFrame:
-    """Return the Gutenberg-Richter parameters; NaN where the fault has no GR branch."""
-    has_gr = data["mag"] > MMIN
-    # GR epistemic branches are dropped when the lowest one would not reach above MMIN.
-    has_epistemic = (data["mag"] - DM / 2 - MAG_UNC).round(6) > MMIN
-    return pd.DataFrame(
-        {
-            "id": data["id"],
-            "name": data["name"],
-            "wt_gr": np.where(has_gr, WT_GR, 0.0),
-            "mmin": np.where(has_gr, MMIN, np.nan),
-            "b": np.where(has_gr, B_VALUE, np.nan),
-            "dm": np.where(has_gr, DM, np.nan),
-            "gr_epistemic": has_gr & has_epistemic,
-        }
-    )
+def magnitude_branches(feature: dict) -> list[dict]:
+    """Return id, name, and magnitude of each epistemic magnitude branch of a fault."""
+    props = feature["properties"]
+    # Three raw magnitudes are JSON numbers and the rest are strings; float() takes both.
+    mag = float(props["magnitude"])
+    return [
+        {"id": feature["id"], "name": props["name"], "mag_id": mag_id, "mag": value, "wt_mag": wt}
+        for mag_id, value, wt in (
+            ("low", round(mag - MAG_UNC, RND), MAG_WT_LOW),
+            ("pref", mag, MAG_WT_PREF),
+            ("high", round(mag + MAG_UNC, RND), MAG_WT_HIGH),
+        )
+    ]
 
 
-def characteristic_table(data: pd.DataFrame) -> pd.DataFrame:
-    """Return the characteristic parameters; the whole weight where there is no GR branch."""
-    return pd.DataFrame(
-        {
-            "id": data["id"],
-            "name": data["name"],
-            "wt_char": np.where(data["mag"] > MMIN, WT_CHAR, 1.0),
-            "sig_m": SIG_M,
-            "n_sig": N_SIG,
-        }
+def has_gr(mag: float) -> bool:
+    """Return whether a fault of this magnitude has a GR branch."""
+    return mag > MMIN
+
+
+def gr_table(features: list[dict]) -> pd.DataFrame:
+    """Return the Gutenberg-Richter rows; none where the fault has no GR branch."""
+    records = []
+    for feature in features:
+        low, pref, high = magnitude_branches(feature)
+        if not has_gr(pref["mag"]):
+            continue
+        # GR epistemic branches are dropped when the lowest one would not reach above MMIN.
+        if round(pref["mag"] - DM / 2 - MAG_UNC, 6) > MMIN:
+            branches = [low, pref, high]
+        else:
+            branches = [{**pref, "wt_mag": 1.0}]
+        records += [
+            {
+                "id": branch["id"],
+                "name": branch["name"],
+                "mag_id": branch["mag_id"],
+                "mmin": MMIN,
+                "mmax": branch["mag"],
+                "b": B_VALUE,
+                "dm": DM,
+                "wt_mfd": WT_GR,
+                "wt_mag": branch["wt_mag"],
+            }
+            for branch in branches
+        ]
+    return pd.DataFrame(records)
+
+
+def characteristic_table(features: list[dict]) -> pd.DataFrame:
+    """Return the characteristic rows; the whole MFD weight where there is no GR branch."""
+    records = []
+    for feature in features:
+        branches = magnitude_branches(feature)
+        wt_mfd = WT_CHAR if has_gr(branches[1]["mag"]) else 1.0
+        records += [
+            {
+                "id": branch["id"],
+                "name": branch["name"],
+                "mag_id": branch["mag_id"],
+                "m": branch["mag"],
+                "sig_m": SIG_M,
+                "n_sig": N_SIG,
+                "wt_mfd": wt_mfd,
+                "wt_mag": branch["wt_mag"],
+            }
+            for branch in branches
+        ]
+    return pd.DataFrame(records)
+
+
+def dumps_readable(collection: dict) -> str:
+    """Return indented JSON with each coordinate array on a single line."""
+    text = json.dumps(collection, indent=2)
+    return re.sub(
+        r"\[\s*(-?[\d.eE+-]+(?:,\s*-?[\d.eE+-]+)+)\s*\]",
+        lambda m: "[" + re.sub(r"\s+", " ", m[1]) + "]",
+        text,
     )
 
 
 def write_geojson(features: list[dict], path: Path) -> None:
-    """Write id, name and the unchanged raw geometry of each fault as a FeatureCollection."""
+    """Write id, name, and the unchanged raw geometry of each fault as a FeatureCollection."""
     collection = {
         "type": "FeatureCollection",
         "features": [
@@ -145,7 +192,7 @@ def write_geojson(features: list[dict], path: Path) -> None:
             for feature in features
         ],
     }
-    path.write_text(json.dumps(collection), encoding="utf-8")
+    path.write_text(dumps_readable(collection), encoding="utf-8")
 
 
 def check_ids(features: list[dict], parent_id_path: Path) -> None:
@@ -170,11 +217,10 @@ def main() -> None:
 
     features = read_features(fault_dir)
     check_ids(features, parent_id_path=out_dir / "parent_id.csv")
-    data = data_table(features)
     tables = {
-        "faults_crustal_data.csv": data,
-        "faults_crustal_gr.csv": gr_table(data),
-        "faults_crustal_characteristic.csv": characteristic_table(data),
+        "faults_crustal_data.csv": data_table(features),
+        "faults_crustal_gr.csv": gr_table(features),
+        "faults_crustal_characteristic.csv": characteristic_table(features),
     }
     out_dir.mkdir(parents=True, exist_ok=True)
     for name, table in tables.items():

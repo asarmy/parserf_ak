@@ -1,6 +1,3 @@
-references/
-.DS_Store
-
 # Python
 __pycache__/
 *.py[cod]
@@ -15,3 +12,11 @@ dist/
 .coverage
 htmlcov/
 .ipynb_checkpoints/
+
+
+# Misc
+references/
+.DS_Store
+CLAUDE.md
+scratch/
+source-inventory.txt

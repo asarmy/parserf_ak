@@ -1,0 +1,425 @@
+segmentation,deformation_model,seismogenic_zone,name,name2,ids,mag_id,m,rate,wt_mag
+1_seg,geologic,narrow,Yakataga,"Yakataga (geologic, narrow)",4820,M1,7.82,1.3210e-03,0.25
+1_seg,geologic,narrow,Yakataga,"Yakataga (geologic, narrow)",4820,M2,7.95,1.3210e-03,0.25
+1_seg,geologic,narrow,Yakataga,"Yakataga (geologic, narrow)",4820,M3,7.84,1.3210e-03,0.25
+1_seg,geologic,narrow,Yakataga,"Yakataga (geologic, narrow)",4820,M4,8.02,1.3210e-03,0.25
+1_seg,geologic,narrow,Prince William Sound,"Prince William Sound (geologic, narrow)",4821,M1,8.76,1.6835e-03,0.25
+1_seg,geologic,narrow,Prince William Sound,"Prince William Sound (geologic, narrow)",4821,M2,9.05,1.6835e-03,0.25
+1_seg,geologic,narrow,Prince William Sound,"Prince William Sound (geologic, narrow)",4821,M3,8.64,1.6835e-03,0.25
+1_seg,geologic,narrow,Prince William Sound,"Prince William Sound (geologic, narrow)",4821,M4,8.96,1.6835e-03,0.25
+1_seg,geologic,narrow,Kenai,"Kenai (geologic, narrow)",4822,M1,8.39,2.2676e-03,0.25
+1_seg,geologic,narrow,Kenai,"Kenai (geologic, narrow)",4822,M2,8.62,2.2676e-03,0.25
+1_seg,geologic,narrow,Kenai,"Kenai (geologic, narrow)",4822,M3,8.33,2.2676e-03,0.25
+1_seg,geologic,narrow,Kenai,"Kenai (geologic, narrow)",4822,M4,8.6,2.2676e-03,0.25
+1_seg,geologic,narrow,Barren Islands,"Barren Islands (geologic, narrow)",4823,M1,8.14,2.2676e-03,0.25
+1_seg,geologic,narrow,Barren Islands,"Barren Islands (geologic, narrow)",4823,M2,8.33,2.2676e-03,0.25
+1_seg,geologic,narrow,Barren Islands,"Barren Islands (geologic, narrow)",4823,M3,8.11,2.2676e-03,0.25
+1_seg,geologic,narrow,Barren Islands,"Barren Islands (geologic, narrow)",4823,M4,8.34,2.2676e-03,0.25
+1_seg,geologic,narrow,Kodiak,"Kodiak (geologic, narrow)",4824,M1,8.53,2.6385e-03,0.25
+1_seg,geologic,narrow,Kodiak,"Kodiak (geologic, narrow)",4824,M2,8.78,2.6385e-03,0.25
+1_seg,geologic,narrow,Kodiak,"Kodiak (geologic, narrow)",4824,M3,8.44,2.6385e-03,0.25
+1_seg,geologic,narrow,Kodiak,"Kodiak (geologic, narrow)",4824,M4,8.73,2.6385e-03,0.25
+1_seg,geologic,narrow,Semidi,"Semidi (geologic, narrow)",4825,M1,8.3,4.5045e-03,0.25
+1_seg,geologic,narrow,Semidi,"Semidi (geologic, narrow)",4825,M2,8.51,4.5045e-03,0.25
+1_seg,geologic,narrow,Semidi,"Semidi (geologic, narrow)",4825,M3,8.25,4.5045e-03,0.25
+1_seg,geologic,narrow,Semidi,"Semidi (geologic, narrow)",4825,M4,8.5,4.5045e-03,0.25
+1_seg,geologic,narrow,Shumagin,"Shumagin (geologic, narrow)",4826,M1,8.15,2.9412e-04,0.25
+1_seg,geologic,narrow,Shumagin,"Shumagin (geologic, narrow)",4826,M2,8.34,2.9412e-04,0.25
+1_seg,geologic,narrow,Shumagin,"Shumagin (geologic, narrow)",4826,M3,8.12,2.9412e-04,0.25
+1_seg,geologic,narrow,Shumagin,"Shumagin (geologic, narrow)",4826,M4,8.35,2.9412e-04,0.25
+1_seg,geologic,narrow,Sanak,"Sanak (geologic, narrow)",4827,M1,8.25,1.0010e-03,0.25
+1_seg,geologic,narrow,Sanak,"Sanak (geologic, narrow)",4827,M2,8.46,1.0010e-03,0.25
+1_seg,geologic,narrow,Sanak,"Sanak (geologic, narrow)",4827,M3,8.21,1.0010e-03,0.25
+1_seg,geologic,narrow,Sanak,"Sanak (geologic, narrow)",4827,M4,8.45,1.0010e-03,0.25
+1_seg,geologic,narrow,Fox Islands,"Fox Islands (geologic, narrow)",4828,M1,8.37,4.7619e-03,0.25
+1_seg,geologic,narrow,Fox Islands,"Fox Islands (geologic, narrow)",4828,M2,8.6,4.7619e-03,0.25
+1_seg,geologic,narrow,Fox Islands,"Fox Islands (geologic, narrow)",4828,M3,8.31,4.7619e-03,0.25
+1_seg,geologic,narrow,Fox Islands,"Fox Islands (geologic, narrow)",4828,M4,8.57,4.7619e-03,0.25
+1_seg,geologic,narrow,Andreanof,"Andreanof (geologic, narrow)",4829,M1,8.25,5.0000e-03,0.25
+1_seg,geologic,narrow,Andreanof,"Andreanof (geologic, narrow)",4829,M2,8.46,5.0000e-03,0.25
+1_seg,geologic,narrow,Andreanof,"Andreanof (geologic, narrow)",4829,M3,8.21,5.0000e-03,0.25
+1_seg,geologic,narrow,Andreanof,"Andreanof (geologic, narrow)",4829,M4,8.46,5.0000e-03,0.25
+1_seg,geologic,narrow,Adak,"Adak (geologic, narrow)",4830,M1,8.22,5.0000e-03,0.25
+1_seg,geologic,narrow,Adak,"Adak (geologic, narrow)",4830,M2,8.43,5.0000e-03,0.25
+1_seg,geologic,narrow,Adak,"Adak (geologic, narrow)",4830,M3,8.19,5.0000e-03,0.25
+1_seg,geologic,narrow,Adak,"Adak (geologic, narrow)",4830,M4,8.43,5.0000e-03,0.25
+1_seg,geologic,narrow,Amchitka,"Amchitka (geologic, narrow)",4831,M1,8.13,5.0000e-03,0.25
+1_seg,geologic,narrow,Amchitka,"Amchitka (geologic, narrow)",4831,M2,8.31,5.0000e-03,0.25
+1_seg,geologic,narrow,Amchitka,"Amchitka (geologic, narrow)",4831,M3,8.1,5.0000e-03,0.25
+1_seg,geologic,narrow,Amchitka,"Amchitka (geologic, narrow)",4831,M4,8.33,5.0000e-03,0.25
+1_seg,geologic,narrow,Attu,"Attu (geologic, narrow)",4832,M1,8.24,5.0000e-03,0.25
+1_seg,geologic,narrow,Attu,"Attu (geologic, narrow)",4832,M2,8.45,5.0000e-03,0.25
+1_seg,geologic,narrow,Attu,"Attu (geologic, narrow)",4832,M3,8.2,5.0000e-03,0.25
+1_seg,geologic,narrow,Attu,"Attu (geologic, narrow)",4832,M4,8.44,5.0000e-03,0.25
+1_seg,geologic,narrow,Komandorski,"Komandorski (geologic, narrow)",4833,M1,8.26,5.0000e-03,0.25
+1_seg,geologic,narrow,Komandorski,"Komandorski (geologic, narrow)",4833,M2,8.47,5.0000e-03,0.25
+1_seg,geologic,narrow,Komandorski,"Komandorski (geologic, narrow)",4833,M3,8.22,5.0000e-03,0.25
+1_seg,geologic,narrow,Komandorski,"Komandorski (geologic, narrow)",4833,M4,8.46,5.0000e-03,0.25
+1_seg,geologic,wide,Yakataga,"Yakataga (geologic, wide)",4840,M1,7.82,1.3210e-03,0.25
+1_seg,geologic,wide,Yakataga,"Yakataga (geologic, wide)",4840,M2,7.95,1.3210e-03,0.25
+1_seg,geologic,wide,Yakataga,"Yakataga (geologic, wide)",4840,M3,7.84,1.3210e-03,0.25
+1_seg,geologic,wide,Yakataga,"Yakataga (geologic, wide)",4840,M4,8.02,1.3210e-03,0.25
+1_seg,geologic,wide,Prince William Sound,"Prince William Sound (geologic, wide)",4841,M1,8.76,1.6835e-03,0.25
+1_seg,geologic,wide,Prince William Sound,"Prince William Sound (geologic, wide)",4841,M2,9.05,1.6835e-03,0.25
+1_seg,geologic,wide,Prince William Sound,"Prince William Sound (geologic, wide)",4841,M3,8.64,1.6835e-03,0.25
+1_seg,geologic,wide,Prince William Sound,"Prince William Sound (geologic, wide)",4841,M4,8.96,1.6835e-03,0.25
+1_seg,geologic,wide,Kenai,"Kenai (geologic, wide)",4842,M1,8.39,2.2676e-03,0.25
+1_seg,geologic,wide,Kenai,"Kenai (geologic, wide)",4842,M2,8.62,2.2676e-03,0.25
+1_seg,geologic,wide,Kenai,"Kenai (geologic, wide)",4842,M3,8.33,2.2676e-03,0.25
+1_seg,geologic,wide,Kenai,"Kenai (geologic, wide)",4842,M4,8.6,2.2676e-03,0.25
+1_seg,geologic,wide,Barren Islands,"Barren Islands (geologic, wide)",4843,M1,8.14,2.2676e-03,0.25
+1_seg,geologic,wide,Barren Islands,"Barren Islands (geologic, wide)",4843,M2,8.33,2.2676e-03,0.25
+1_seg,geologic,wide,Barren Islands,"Barren Islands (geologic, wide)",4843,M3,8.11,2.2676e-03,0.25
+1_seg,geologic,wide,Barren Islands,"Barren Islands (geologic, wide)",4843,M4,8.34,2.2676e-03,0.25
+1_seg,geologic,wide,Kodiak,"Kodiak (geologic, wide)",4844,M1,8.53,2.6385e-03,0.25
+1_seg,geologic,wide,Kodiak,"Kodiak (geologic, wide)",4844,M2,8.78,2.6385e-03,0.25
+1_seg,geologic,wide,Kodiak,"Kodiak (geologic, wide)",4844,M3,8.44,2.6385e-03,0.25
+1_seg,geologic,wide,Kodiak,"Kodiak (geologic, wide)",4844,M4,8.73,2.6385e-03,0.25
+1_seg,geologic,wide,Semidi,"Semidi (geologic, wide)",4845,M1,8.3,4.5045e-03,0.25
+1_seg,geologic,wide,Semidi,"Semidi (geologic, wide)",4845,M2,8.51,4.5045e-03,0.25
+1_seg,geologic,wide,Semidi,"Semidi (geologic, wide)",4845,M3,8.25,4.5045e-03,0.25
+1_seg,geologic,wide,Semidi,"Semidi (geologic, wide)",4845,M4,8.5,4.5045e-03,0.25
+1_seg,geologic,wide,Shumagin,"Shumagin (geologic, wide)",4846,M1,8.15,2.9412e-04,0.25
+1_seg,geologic,wide,Shumagin,"Shumagin (geologic, wide)",4846,M2,8.34,2.9412e-04,0.25
+1_seg,geologic,wide,Shumagin,"Shumagin (geologic, wide)",4846,M3,8.12,2.9412e-04,0.25
+1_seg,geologic,wide,Shumagin,"Shumagin (geologic, wide)",4846,M4,8.35,2.9412e-04,0.25
+1_seg,geologic,wide,Sanak,"Sanak (geologic, wide)",4847,M1,8.25,1.0010e-03,0.25
+1_seg,geologic,wide,Sanak,"Sanak (geologic, wide)",4847,M2,8.46,1.0010e-03,0.25
+1_seg,geologic,wide,Sanak,"Sanak (geologic, wide)",4847,M3,8.21,1.0010e-03,0.25
+1_seg,geologic,wide,Sanak,"Sanak (geologic, wide)",4847,M4,8.45,1.0010e-03,0.25
+1_seg,geologic,wide,Fox Islands,"Fox Islands (geologic, wide)",4848,M1,8.37,4.7619e-03,0.25
+1_seg,geologic,wide,Fox Islands,"Fox Islands (geologic, wide)",4848,M2,8.6,4.7619e-03,0.25
+1_seg,geologic,wide,Fox Islands,"Fox Islands (geologic, wide)",4848,M3,8.31,4.7619e-03,0.25
+1_seg,geologic,wide,Fox Islands,"Fox Islands (geologic, wide)",4848,M4,8.57,4.7619e-03,0.25
+1_seg,geologic,wide,Andreanof,"Andreanof (geologic, wide)",4849,M1,8.25,5.0000e-03,0.25
+1_seg,geologic,wide,Andreanof,"Andreanof (geologic, wide)",4849,M2,8.46,5.0000e-03,0.25
+1_seg,geologic,wide,Andreanof,"Andreanof (geologic, wide)",4849,M3,8.21,5.0000e-03,0.25
+1_seg,geologic,wide,Andreanof,"Andreanof (geologic, wide)",4849,M4,8.46,5.0000e-03,0.25
+1_seg,geologic,wide,Adak,"Adak (geologic, wide)",4850,M1,8.22,5.0000e-03,0.25
+1_seg,geologic,wide,Adak,"Adak (geologic, wide)",4850,M2,8.43,5.0000e-03,0.25
+1_seg,geologic,wide,Adak,"Adak (geologic, wide)",4850,M3,8.19,5.0000e-03,0.25
+1_seg,geologic,wide,Adak,"Adak (geologic, wide)",4850,M4,8.43,5.0000e-03,0.25
+1_seg,geologic,wide,Amchitka,"Amchitka (geologic, wide)",4851,M1,8.13,5.0000e-03,0.25
+1_seg,geologic,wide,Amchitka,"Amchitka (geologic, wide)",4851,M2,8.31,5.0000e-03,0.25
+1_seg,geologic,wide,Amchitka,"Amchitka (geologic, wide)",4851,M3,8.1,5.0000e-03,0.25
+1_seg,geologic,wide,Amchitka,"Amchitka (geologic, wide)",4851,M4,8.33,5.0000e-03,0.25
+1_seg,geologic,wide,Attu,"Attu (geologic, wide)",4852,M1,8.24,5.0000e-03,0.25
+1_seg,geologic,wide,Attu,"Attu (geologic, wide)",4852,M2,8.45,5.0000e-03,0.25
+1_seg,geologic,wide,Attu,"Attu (geologic, wide)",4852,M3,8.2,5.0000e-03,0.25
+1_seg,geologic,wide,Attu,"Attu (geologic, wide)",4852,M4,8.44,5.0000e-03,0.25
+1_seg,geologic,wide,Komandorski,"Komandorski (geologic, wide)",4853,M1,8.26,5.0000e-03,0.25
+1_seg,geologic,wide,Komandorski,"Komandorski (geologic, wide)",4853,M2,8.47,5.0000e-03,0.25
+1_seg,geologic,wide,Komandorski,"Komandorski (geologic, wide)",4853,M3,8.22,5.0000e-03,0.25
+1_seg,geologic,wide,Komandorski,"Komandorski (geologic, wide)",4853,M4,8.46,5.0000e-03,0.25
+1_seg,geodetic,modeled,Yakataga,Yakataga (geodetic),4860,M1,7.42,1.4319e-02,0.25
+1_seg,geodetic,modeled,Yakataga,Yakataga (geodetic),4860,M2,7.49,1.1173e-02,0.25
+1_seg,geodetic,modeled,Yakataga,Yakataga (geodetic),4860,M3,7.5,1.0594e-02,0.25
+1_seg,geodetic,modeled,Yakataga,Yakataga (geodetic),4860,M4,7.62,7.0879e-03,0.25
+1_seg,geodetic,modeled,Prince William Sound,Prince William Sound (geodetic),4861,M1,8.74,1.0732e-02,0.25
+1_seg,geodetic,modeled,Prince William Sound,Prince William Sound (geodetic),4861,M2,9.03,3.9729e-03,0.25
+1_seg,geodetic,modeled,Prince William Sound,Prince William Sound (geodetic),4861,M3,8.62,1.6076e-02,0.25
+1_seg,geodetic,modeled,Prince William Sound,Prince William Sound (geodetic),4861,M4,8.95,5.3125e-03,0.25
+1_seg,geodetic,modeled,Kenai,Kenai (geodetic),4862,M1,8.17,2.0961e-02,0.25
+1_seg,geodetic,modeled,Kenai,Kenai (geodetic),4862,M2,8.37,1.0672e-02,0.25
+1_seg,geodetic,modeled,Kenai,Kenai (geodetic),4862,M3,8.15,2.3225e-02,0.25
+1_seg,geodetic,modeled,Kenai,Kenai (geodetic),4862,M4,8.38,1.0376e-02,0.25
+1_seg,geodetic,modeled,Barren Islands,Barren Islands (geodetic),4863,M1,7.63,1.9875e-02,0.25
+1_seg,geodetic,modeled,Barren Islands,Barren Islands (geodetic),4863,M2,7.74,1.3720e-02,0.25
+1_seg,geodetic,modeled,Barren Islands,Barren Islands (geodetic),4863,M3,7.69,1.6511e-02,0.25
+1_seg,geodetic,modeled,Barren Islands,Barren Islands (geodetic),4863,M4,7.84,9.8381e-03,0.25
+1_seg,geodetic,modeled,Kodiak,Kodiak (geodetic),4864,M1,8.48,1.5463e-02,0.25
+1_seg,geodetic,modeled,Kodiak,Kodiak (geodetic),4864,M2,8.73,6.6261e-03,0.25
+1_seg,geodetic,modeled,Kodiak,Kodiak (geodetic),4864,M3,8.4,2.0168e-02,0.25
+1_seg,geodetic,modeled,Kodiak,Kodiak (geodetic),4864,M4,8.69,7.6543e-03,0.25
+1_seg,geodetic,modeled,Semidi,Semidi (geodetic),4865,M1,8.17,1.6293e-02,0.25
+1_seg,geodetic,modeled,Semidi,Semidi (geodetic),4865,M2,8.36,8.3334e-03,0.25
+1_seg,geodetic,modeled,Semidi,Semidi (geodetic),4865,M3,8.14,1.7974e-02,0.25
+1_seg,geodetic,modeled,Semidi,Semidi (geodetic),4865,M4,8.37,8.0649e-03,0.25
+1_seg,geodetic,modeled,Shumagin,Shumagin (geodetic),4866,M1,8.05,8.2346e-03,0.25
+1_seg,geodetic,modeled,Shumagin,Shumagin (geodetic),4866,M2,8.22,4.4991e-03,0.25
+1_seg,geodetic,modeled,Shumagin,Shumagin (geodetic),4866,M3,8.04,8.5348e-03,0.25
+1_seg,geodetic,modeled,Shumagin,Shumagin (geodetic),4866,M4,8.25,4.0762e-03,0.25
+1_seg,geodetic,modeled,Sanak,Sanak (geodetic),4867,M1,8.02,5.8402e-04,0.25
+1_seg,geodetic,modeled,Sanak,Sanak (geodetic),4867,M2,8.19,3.2425e-04,0.25
+1_seg,geodetic,modeled,Sanak,Sanak (geodetic),4867,M3,8.01,5.9618e-04,0.25
+1_seg,geodetic,modeled,Sanak,Sanak (geodetic),4867,M4,8.22,2.8909e-04,0.25
+1_seg,geodetic,modeled,Fox Islands,Fox Islands (geodetic),4868,M1,8.03,2.7632e-02,0.25
+1_seg,geodetic,modeled,Fox Islands,Fox Islands (geodetic),4868,M2,8.2,1.5261e-02,0.25
+1_seg,geodetic,modeled,Fox Islands,Fox Islands (geodetic),4868,M3,8.02,2.8349e-02,0.25
+1_seg,geodetic,modeled,Fox Islands,Fox Islands (geodetic),4868,M4,8.23,1.3678e-02,0.25
+1_seg,geodetic,modeled,Andreanof,Andreanof (geodetic),4869,M1,7.99,8.0677e-03,0.25
+1_seg,geodetic,modeled,Andreanof,Andreanof (geodetic),4869,M2,8.16,4.5475e-03,0.25
+1_seg,geodetic,modeled,Andreanof,Andreanof (geodetic),4869,M3,7.99,8.1187e-03,0.25
+1_seg,geodetic,modeled,Andreanof,Andreanof (geodetic),4869,M4,8.2,3.9935e-03,0.25
+1_seg,geodetic,modeled,Adak,Adak (geodetic),4870,M1,8.13,2.5899e-02,0.25
+1_seg,geodetic,modeled,Adak,Adak (geodetic),4870,M2,8.31,1.3561e-02,0.25
+1_seg,geodetic,modeled,Adak,Adak (geodetic),4870,M3,8.1,2.7945e-02,0.25
+1_seg,geodetic,modeled,Adak,Adak (geodetic),4870,M4,8.33,1.2820e-02,0.25
+1_seg,geodetic,modeled,Amchitka,Amchitka (geodetic),4871,M1,8.31,1.0129e-02,0.25
+1_seg,geodetic,modeled,Amchitka,Amchitka (geodetic),4871,M2,8.53,4.7708e-03,0.25
+1_seg,geodetic,modeled,Amchitka,Amchitka (geodetic),4871,M3,8.26,1.2080e-02,0.25
+1_seg,geodetic,modeled,Amchitka,Amchitka (geodetic),4871,M4,8.52,5.0137e-03,0.25
+1_seg,geodetic,modeled,Attu,Attu (geodetic),4872,M1,8.42,1.0607e-02,0.25
+1_seg,geodetic,modeled,Attu,Attu (geodetic),4872,M2,8.66,4.7032e-03,0.25
+1_seg,geodetic,modeled,Attu,Attu (geodetic),4872,M3,8.35,1.3395e-02,0.25
+1_seg,geodetic,modeled,Attu,Attu (geodetic),4872,M4,8.62,5.2507e-03,0.25
+1_seg,geodetic,modeled,Komandorski,Komandorski (geodetic),4873,M1,8.0,1.6176e-02,0.25
+1_seg,geodetic,modeled,Komandorski,Komandorski (geodetic),4873,M2,8.17,9.0707e-03,0.25
+1_seg,geodetic,modeled,Komandorski,Komandorski (geodetic),4873,M3,8.0,1.6359e-02,0.25
+1_seg,geodetic,modeled,Komandorski,Komandorski (geodetic),4873,M4,8.21,8.0074e-03,0.25
+2_seg,geologic,narrow,Yakataga,"Yakataga (geologic, narrow)",4820,M1,7.82,1.3210e-03,0.25
+2_seg,geologic,narrow,Yakataga,"Yakataga (geologic, narrow)",4820,M2,7.95,1.3210e-03,0.25
+2_seg,geologic,narrow,Yakataga,"Yakataga (geologic, narrow)",4820,M3,7.84,1.3210e-03,0.25
+2_seg,geologic,narrow,Yakataga,"Yakataga (geologic, narrow)",4820,M4,8.02,1.3210e-03,0.25
+2_seg,geologic,narrow,Prince William Sound,"Prince William Sound (geologic, narrow)",4821,M1,8.76,5.4975e-04,0.25
+2_seg,geologic,narrow,Prince William Sound,"Prince William Sound (geologic, narrow)",4821,M2,9.05,5.4975e-04,0.25
+2_seg,geologic,narrow,Prince William Sound,"Prince William Sound (geologic, narrow)",4821,M3,8.64,5.4975e-04,0.25
+2_seg,geologic,narrow,Prince William Sound,"Prince William Sound (geologic, narrow)",4821,M4,8.96,5.4975e-04,0.25
+2_seg,geologic,narrow,PWS - Kenai,"PWS - Kenai (geologic, narrow)",4821-4822,M1,8.91,1.1338e-03,0.25
+2_seg,geologic,narrow,PWS - Kenai,"PWS - Kenai (geologic, narrow)",4821-4822,M2,9.23,1.1338e-03,0.25
+2_seg,geologic,narrow,PWS - Kenai,"PWS - Kenai (geologic, narrow)",4821-4822,M3,8.77,1.1338e-03,0.25
+2_seg,geologic,narrow,PWS - Kenai,"PWS - Kenai (geologic, narrow)",4821-4822,M4,9.12,1.1338e-03,0.25
+2_seg,geologic,narrow,Kenai - Barren - Kodiak,"Kenai - Barren - Kodiak (geologic, narrow)",4822-4823-4824,M1,8.86,1.1338e-03,0.25
+2_seg,geologic,narrow,Kenai - Barren - Kodiak,"Kenai - Barren - Kodiak (geologic, narrow)",4822-4823-4824,M2,9.16,1.1338e-03,0.25
+2_seg,geologic,narrow,Kenai - Barren - Kodiak,"Kenai - Barren - Kodiak (geologic, narrow)",4822-4823-4824,M3,8.72,1.1338e-03,0.25
+2_seg,geologic,narrow,Kenai - Barren - Kodiak,"Kenai - Barren - Kodiak (geologic, narrow)",4822-4823-4824,M4,9.06,1.1338e-03,0.25
+2_seg,geologic,narrow,Barren Islands,"Barren Islands (geologic, narrow)",4823,M1,8.14,1.1338e-03,0.25
+2_seg,geologic,narrow,Barren Islands,"Barren Islands (geologic, narrow)",4823,M2,8.33,1.1338e-03,0.25
+2_seg,geologic,narrow,Barren Islands,"Barren Islands (geologic, narrow)",4823,M3,8.11,1.1338e-03,0.25
+2_seg,geologic,narrow,Barren Islands,"Barren Islands (geologic, narrow)",4823,M4,8.34,1.1338e-03,0.25
+2_seg,geologic,narrow,Kodiak - Semidi,"Kodiak - Semidi (geologic, narrow)",4824-4825,M1,8.73,1.5038e-03,0.25
+2_seg,geologic,narrow,Kodiak - Semidi,"Kodiak - Semidi (geologic, narrow)",4824-4825,M2,9.01,1.5038e-03,0.25
+2_seg,geologic,narrow,Kodiak - Semidi,"Kodiak - Semidi (geologic, narrow)",4824-4825,M3,8.61,1.5038e-03,0.25
+2_seg,geologic,narrow,Kodiak - Semidi,"Kodiak - Semidi (geologic, narrow)",4824-4825,M4,8.93,1.5038e-03,0.25
+2_seg,geologic,narrow,Semidi,"Semidi (geologic, narrow)",4825,M1,8.3,3.0030e-03,0.25
+2_seg,geologic,narrow,Semidi,"Semidi (geologic, narrow)",4825,M2,8.51,3.0030e-03,0.25
+2_seg,geologic,narrow,Semidi,"Semidi (geologic, narrow)",4825,M3,8.25,3.0030e-03,0.25
+2_seg,geologic,narrow,Semidi,"Semidi (geologic, narrow)",4825,M4,8.5,3.0030e-03,0.25
+2_seg,geologic,narrow,Shumagin,"Shumagin (geologic, narrow)",4826,M1,8.15,2.9412e-04,0.25
+2_seg,geologic,narrow,Shumagin,"Shumagin (geologic, narrow)",4826,M2,8.34,2.9412e-04,0.25
+2_seg,geologic,narrow,Shumagin,"Shumagin (geologic, narrow)",4826,M3,8.12,2.9412e-04,0.25
+2_seg,geologic,narrow,Shumagin,"Shumagin (geologic, narrow)",4826,M4,8.35,2.9412e-04,0.25
+2_seg,geologic,narrow,Sanak,"Sanak (geologic, narrow)",4827,M1,8.25,1.0010e-03,0.25
+2_seg,geologic,narrow,Sanak,"Sanak (geologic, narrow)",4827,M2,8.46,1.0010e-03,0.25
+2_seg,geologic,narrow,Sanak,"Sanak (geologic, narrow)",4827,M3,8.21,1.0010e-03,0.25
+2_seg,geologic,narrow,Sanak,"Sanak (geologic, narrow)",4827,M4,8.45,1.0010e-03,0.25
+2_seg,geologic,narrow,Fox Islands,"Fox Islands (geologic, narrow)",4828,M1,8.37,2.2624e-03,0.25
+2_seg,geologic,narrow,Fox Islands,"Fox Islands (geologic, narrow)",4828,M2,8.6,2.2624e-03,0.25
+2_seg,geologic,narrow,Fox Islands,"Fox Islands (geologic, narrow)",4828,M3,8.31,2.2624e-03,0.25
+2_seg,geologic,narrow,Fox Islands,"Fox Islands (geologic, narrow)",4828,M4,8.57,2.2624e-03,0.25
+2_seg,geologic,narrow,Fox - Andreanof,"Fox - Andreanof (geologic, narrow)",4828-4829,M1,8.62,2.5000e-03,0.25
+2_seg,geologic,narrow,Fox - Andreanof,"Fox - Andreanof (geologic, narrow)",4828-4829,M2,8.88,2.5000e-03,0.25
+2_seg,geologic,narrow,Fox - Andreanof,"Fox - Andreanof (geologic, narrow)",4828-4829,M3,8.52,2.5000e-03,0.25
+2_seg,geologic,narrow,Fox - Andreanof,"Fox - Andreanof (geologic, narrow)",4828-4829,M4,8.82,2.5000e-03,0.25
+2_seg,geologic,narrow,Andreanof - Adak,"Andreanof - Adak (geologic, narrow)",4829-4830,M1,8.54,2.5000e-03,0.25
+2_seg,geologic,narrow,Andreanof - Adak,"Andreanof - Adak (geologic, narrow)",4829-4830,M2,8.79,2.5000e-03,0.25
+2_seg,geologic,narrow,Andreanof - Adak,"Andreanof - Adak (geologic, narrow)",4829-4830,M3,8.45,2.5000e-03,0.25
+2_seg,geologic,narrow,Andreanof - Adak,"Andreanof - Adak (geologic, narrow)",4829-4830,M4,8.74,2.5000e-03,0.25
+2_seg,geologic,narrow,Adak - Amchitka,"Adak - Amchitka (geologic, narrow)",4830-4831,M1,8.48,2.5000e-03,0.25
+2_seg,geologic,narrow,Adak - Amchitka,"Adak - Amchitka (geologic, narrow)",4830-4831,M2,8.72,2.5000e-03,0.25
+2_seg,geologic,narrow,Adak - Amchitka,"Adak - Amchitka (geologic, narrow)",4830-4831,M3,8.4,2.5000e-03,0.25
+2_seg,geologic,narrow,Adak - Amchitka,"Adak - Amchitka (geologic, narrow)",4830-4831,M4,8.68,2.5000e-03,0.25
+2_seg,geologic,narrow,Amchitka - Attu,"Amchitka - Attu (geologic, narrow)",4831-4832,M1,8.49,2.5000e-03,0.25
+2_seg,geologic,narrow,Amchitka - Attu,"Amchitka - Attu (geologic, narrow)",4831-4832,M2,8.73,2.5000e-03,0.25
+2_seg,geologic,narrow,Amchitka - Attu,"Amchitka - Attu (geologic, narrow)",4831-4832,M3,8.41,2.5000e-03,0.25
+2_seg,geologic,narrow,Amchitka - Attu,"Amchitka - Attu (geologic, narrow)",4831-4832,M4,8.69,2.5000e-03,0.25
+2_seg,geologic,narrow,Attu - Komandorski,"Attu - Komandorski (geologic, narrow)",4832-4833,M1,8.55,2.5000e-03,0.25
+2_seg,geologic,narrow,Attu - Komandorski,"Attu - Komandorski (geologic, narrow)",4832-4833,M2,8.81,2.5000e-03,0.25
+2_seg,geologic,narrow,Attu - Komandorski,"Attu - Komandorski (geologic, narrow)",4832-4833,M3,8.46,2.5000e-03,0.25
+2_seg,geologic,narrow,Attu - Komandorski,"Attu - Komandorski (geologic, narrow)",4832-4833,M4,8.75,2.5000e-03,0.25
+2_seg,geologic,narrow,Komandorski,"Komandorski (geologic, narrow)",4833,M1,8.26,2.5000e-03,0.25
+2_seg,geologic,narrow,Komandorski,"Komandorski (geologic, narrow)",4833,M2,8.47,2.5000e-03,0.25
+2_seg,geologic,narrow,Komandorski,"Komandorski (geologic, narrow)",4833,M3,8.22,2.5000e-03,0.25
+2_seg,geologic,narrow,Komandorski,"Komandorski (geologic, narrow)",4833,M4,8.46,2.5000e-03,0.25
+2_seg,geologic,wide,Yakataga,"Yakataga (geologic, wide)",4840,M1,7.82,1.3210e-03,0.25
+2_seg,geologic,wide,Yakataga,"Yakataga (geologic, wide)",4840,M2,7.95,1.3210e-03,0.25
+2_seg,geologic,wide,Yakataga,"Yakataga (geologic, wide)",4840,M3,7.84,1.3210e-03,0.25
+2_seg,geologic,wide,Yakataga,"Yakataga (geologic, wide)",4840,M4,8.02,1.3210e-03,0.25
+2_seg,geologic,wide,Prince William Sound,"Prince William Sound (geologic, wide)",4841,M1,8.76,5.4975e-04,0.25
+2_seg,geologic,wide,Prince William Sound,"Prince William Sound (geologic, wide)",4841,M2,9.05,5.4975e-04,0.25
+2_seg,geologic,wide,Prince William Sound,"Prince William Sound (geologic, wide)",4841,M3,8.64,5.4975e-04,0.25
+2_seg,geologic,wide,Prince William Sound,"Prince William Sound (geologic, wide)",4841,M4,8.96,5.4975e-04,0.25
+2_seg,geologic,wide,PWS - Kenai,"PWS - Kenai (geologic, wide)",4841-4842,M1,8.91,1.1338e-03,0.25
+2_seg,geologic,wide,PWS - Kenai,"PWS - Kenai (geologic, wide)",4841-4842,M2,9.23,1.1338e-03,0.25
+2_seg,geologic,wide,PWS - Kenai,"PWS - Kenai (geologic, wide)",4841-4842,M3,8.77,1.1338e-03,0.25
+2_seg,geologic,wide,PWS - Kenai,"PWS - Kenai (geologic, wide)",4841-4842,M4,9.12,1.1338e-03,0.25
+2_seg,geologic,wide,Kenai - Barren - Kodiak,"Kenai - Barren - Kodiak (geologic, wide)",4842-4843-4844,M1,8.86,1.1338e-03,0.25
+2_seg,geologic,wide,Kenai - Barren - Kodiak,"Kenai - Barren - Kodiak (geologic, wide)",4842-4843-4844,M2,9.16,1.1338e-03,0.25
+2_seg,geologic,wide,Kenai - Barren - Kodiak,"Kenai - Barren - Kodiak (geologic, wide)",4842-4843-4844,M3,8.72,1.1338e-03,0.25
+2_seg,geologic,wide,Kenai - Barren - Kodiak,"Kenai - Barren - Kodiak (geologic, wide)",4842-4843-4844,M4,9.06,1.1338e-03,0.25
+2_seg,geologic,wide,Barren Islands,"Barren Islands (geologic, wide)",4843,M1,8.14,1.1338e-03,0.25
+2_seg,geologic,wide,Barren Islands,"Barren Islands (geologic, wide)",4843,M2,8.33,1.1338e-03,0.25
+2_seg,geologic,wide,Barren Islands,"Barren Islands (geologic, wide)",4843,M3,8.11,1.1338e-03,0.25
+2_seg,geologic,wide,Barren Islands,"Barren Islands (geologic, wide)",4843,M4,8.34,1.1338e-03,0.25
+2_seg,geologic,wide,Kodiak - Semidi,"Kodiak - Semidi (geologic, wide)",4844-4845,M1,8.73,1.5038e-03,0.25
+2_seg,geologic,wide,Kodiak - Semidi,"Kodiak - Semidi (geologic, wide)",4844-4845,M2,9.01,1.5038e-03,0.25
+2_seg,geologic,wide,Kodiak - Semidi,"Kodiak - Semidi (geologic, wide)",4844-4845,M3,8.61,1.5038e-03,0.25
+2_seg,geologic,wide,Kodiak - Semidi,"Kodiak - Semidi (geologic, wide)",4844-4845,M4,8.93,1.5038e-03,0.25
+2_seg,geologic,wide,Semidi,"Semidi (geologic, wide)",4845,M1,8.3,3.0030e-03,0.25
+2_seg,geologic,wide,Semidi,"Semidi (geologic, wide)",4845,M2,8.51,3.0030e-03,0.25
+2_seg,geologic,wide,Semidi,"Semidi (geologic, wide)",4845,M3,8.25,3.0030e-03,0.25
+2_seg,geologic,wide,Semidi,"Semidi (geologic, wide)",4845,M4,8.5,3.0030e-03,0.25
+2_seg,geologic,wide,Shumagin,"Shumagin (geologic, wide)",4846,M1,8.15,2.9412e-04,0.25
+2_seg,geologic,wide,Shumagin,"Shumagin (geologic, wide)",4846,M2,8.34,2.9412e-04,0.25
+2_seg,geologic,wide,Shumagin,"Shumagin (geologic, wide)",4846,M3,8.12,2.9412e-04,0.25
+2_seg,geologic,wide,Shumagin,"Shumagin (geologic, wide)",4846,M4,8.35,2.9412e-04,0.25
+2_seg,geologic,wide,Sanak,"Sanak (geologic, wide)",4847,M1,8.25,1.0010e-03,0.25
+2_seg,geologic,wide,Sanak,"Sanak (geologic, wide)",4847,M2,8.46,1.0010e-03,0.25
+2_seg,geologic,wide,Sanak,"Sanak (geologic, wide)",4847,M3,8.21,1.0010e-03,0.25
+2_seg,geologic,wide,Sanak,"Sanak (geologic, wide)",4847,M4,8.45,1.0010e-03,0.25
+2_seg,geologic,wide,Fox Islands,"Fox Islands (geologic, wide)",4848,M1,8.37,2.2624e-03,0.25
+2_seg,geologic,wide,Fox Islands,"Fox Islands (geologic, wide)",4848,M2,8.6,2.2624e-03,0.25
+2_seg,geologic,wide,Fox Islands,"Fox Islands (geologic, wide)",4848,M3,8.31,2.2624e-03,0.25
+2_seg,geologic,wide,Fox Islands,"Fox Islands (geologic, wide)",4848,M4,8.57,2.2624e-03,0.25
+2_seg,geologic,wide,Fox - Andreanof,"Fox - Andreanof (geologic, wide)",4848-4849,M1,8.62,2.5000e-03,0.25
+2_seg,geologic,wide,Fox - Andreanof,"Fox - Andreanof (geologic, wide)",4848-4849,M2,8.88,2.5000e-03,0.25
+2_seg,geologic,wide,Fox - Andreanof,"Fox - Andreanof (geologic, wide)",4848-4849,M3,8.52,2.5000e-03,0.25
+2_seg,geologic,wide,Fox - Andreanof,"Fox - Andreanof (geologic, wide)",4848-4849,M4,8.82,2.5000e-03,0.25
+2_seg,geologic,wide,Andreanof - Adak,"Andreanof - Adak (geologic, wide)",4849-4850,M1,8.54,2.5000e-03,0.25
+2_seg,geologic,wide,Andreanof - Adak,"Andreanof - Adak (geologic, wide)",4849-4850,M2,8.79,2.5000e-03,0.25
+2_seg,geologic,wide,Andreanof - Adak,"Andreanof - Adak (geologic, wide)",4849-4850,M3,8.45,2.5000e-03,0.25
+2_seg,geologic,wide,Andreanof - Adak,"Andreanof - Adak (geologic, wide)",4849-4850,M4,8.74,2.5000e-03,0.25
+2_seg,geologic,wide,Adak - Amchitka,"Adak - Amchitka (geologic, wide)",4850-4851,M1,8.48,2.5000e-03,0.25
+2_seg,geologic,wide,Adak - Amchitka,"Adak - Amchitka (geologic, wide)",4850-4851,M2,8.72,2.5000e-03,0.25
+2_seg,geologic,wide,Adak - Amchitka,"Adak - Amchitka (geologic, wide)",4850-4851,M3,8.4,2.5000e-03,0.25
+2_seg,geologic,wide,Adak - Amchitka,"Adak - Amchitka (geologic, wide)",4850-4851,M4,8.68,2.5000e-03,0.25
+2_seg,geologic,wide,Amchitka - Attu,"Amchitka - Attu (geologic, wide)",4851-4852,M1,8.49,2.5000e-03,0.25
+2_seg,geologic,wide,Amchitka - Attu,"Amchitka - Attu (geologic, wide)",4851-4852,M2,8.73,2.5000e-03,0.25
+2_seg,geologic,wide,Amchitka - Attu,"Amchitka - Attu (geologic, wide)",4851-4852,M3,8.41,2.5000e-03,0.25
+2_seg,geologic,wide,Amchitka - Attu,"Amchitka - Attu (geologic, wide)",4851-4852,M4,8.69,2.5000e-03,0.25
+2_seg,geologic,wide,Attu - Komandorski,"Attu - Komandorski (geologic, wide)",4852-4853,M1,8.55,2.5000e-03,0.25
+2_seg,geologic,wide,Attu - Komandorski,"Attu - Komandorski (geologic, wide)",4852-4853,M2,8.81,2.5000e-03,0.25
+2_seg,geologic,wide,Attu - Komandorski,"Attu - Komandorski (geologic, wide)",4852-4853,M3,8.46,2.5000e-03,0.25
+2_seg,geologic,wide,Attu - Komandorski,"Attu - Komandorski (geologic, wide)",4852-4853,M4,8.75,2.5000e-03,0.25
+2_seg,geologic,wide,Komandorski,"Komandorski (geologic, wide)",4853,M1,8.26,2.5000e-03,0.25
+2_seg,geologic,wide,Komandorski,"Komandorski (geologic, wide)",4853,M2,8.47,2.5000e-03,0.25
+2_seg,geologic,wide,Komandorski,"Komandorski (geologic, wide)",4853,M3,8.22,2.5000e-03,0.25
+2_seg,geologic,wide,Komandorski,"Komandorski (geologic, wide)",4853,M4,8.46,2.5000e-03,0.25
+3_seg,geologic,narrow,Yakataga,"Yakataga (geologic, narrow)",4820,M1,7.82,1.3210e-03,0.25
+3_seg,geologic,narrow,Yakataga,"Yakataga (geologic, narrow)",4820,M2,7.95,1.3210e-03,0.25
+3_seg,geologic,narrow,Yakataga,"Yakataga (geologic, narrow)",4820,M3,7.84,1.3210e-03,0.25
+3_seg,geologic,narrow,Yakataga,"Yakataga (geologic, narrow)",4820,M4,8.02,1.3210e-03,0.25
+3_seg,geologic,narrow,Prince William Sound,"Prince William Sound (geologic, narrow)",4821,M1,8.76,5.4975e-04,0.25
+3_seg,geologic,narrow,Prince William Sound,"Prince William Sound (geologic, narrow)",4821,M2,9.05,5.4975e-04,0.25
+3_seg,geologic,narrow,Prince William Sound,"Prince William Sound (geologic, narrow)",4821,M3,8.64,5.4975e-04,0.25
+3_seg,geologic,narrow,Prince William Sound,"Prince William Sound (geologic, narrow)",4821,M4,8.96,5.4975e-04,0.25
+3_seg,geologic,narrow,PWS - Kenai - Barren - Kodiak,"PWS - Kenai - Barren - Kodiak (geologic, narrow)",4821-4822-4823-4824,M1,9.11,1.1338e-03,0.25
+3_seg,geologic,narrow,PWS - Kenai - Barren - Kodiak,"PWS - Kenai - Barren - Kodiak (geologic, narrow)",4821-4822-4823-4824,M2,9.4,1.1338e-03,0.25
+3_seg,geologic,narrow,PWS - Kenai - Barren - Kodiak,"PWS - Kenai - Barren - Kodiak (geologic, narrow)",4821-4822-4823-4824,M3,8.94,1.1338e-03,0.25
+3_seg,geologic,narrow,PWS - Kenai - Barren - Kodiak,"PWS - Kenai - Barren - Kodiak (geologic, narrow)",4821-4822-4823-4824,M4,9.32,1.1338e-03,0.25
+3_seg,geologic,narrow,Kenai - Barren - Kodiak - Semidi,"Kenai - Barren - Kodiak - Semidi (geologic, narrow)",4822-4823-4824-4825,M1,8.96,1.1338e-03,0.25
+3_seg,geologic,narrow,Kenai - Barren - Kodiak - Semidi,"Kenai - Barren - Kodiak - Semidi (geologic, narrow)",4822-4823-4824-4825,M2,9.29,1.1338e-03,0.25
+3_seg,geologic,narrow,Kenai - Barren - Kodiak - Semidi,"Kenai - Barren - Kodiak - Semidi (geologic, narrow)",4822-4823-4824-4825,M3,8.81,1.1338e-03,0.25
+3_seg,geologic,narrow,Kenai - Barren - Kodiak - Semidi,"Kenai - Barren - Kodiak - Semidi (geologic, narrow)",4822-4823-4824-4825,M4,9.17,1.1338e-03,0.25
+3_seg,geologic,narrow,Kodiak,"Kodiak (geologic, narrow)",4824,M1,8.53,3.7092e-04,0.25
+3_seg,geologic,narrow,Kodiak,"Kodiak (geologic, narrow)",4824,M2,8.78,3.7092e-04,0.25
+3_seg,geologic,narrow,Kodiak,"Kodiak (geologic, narrow)",4824,M3,8.44,3.7092e-04,0.25
+3_seg,geologic,narrow,Kodiak,"Kodiak (geologic, narrow)",4824,M4,8.73,3.7092e-04,0.25
+3_seg,geologic,narrow,Semidi,"Semidi (geologic, narrow)",4825,M1,8.3,3.3670e-03,0.25
+3_seg,geologic,narrow,Semidi,"Semidi (geologic, narrow)",4825,M2,8.51,3.3670e-03,0.25
+3_seg,geologic,narrow,Semidi,"Semidi (geologic, narrow)",4825,M3,8.25,3.3670e-03,0.25
+3_seg,geologic,narrow,Semidi,"Semidi (geologic, narrow)",4825,M4,8.5,3.3670e-03,0.25
+3_seg,geologic,narrow,Shumagin,"Shumagin (geologic, narrow)",4826,M1,8.15,2.9412e-04,0.25
+3_seg,geologic,narrow,Shumagin,"Shumagin (geologic, narrow)",4826,M2,8.34,2.9412e-04,0.25
+3_seg,geologic,narrow,Shumagin,"Shumagin (geologic, narrow)",4826,M3,8.12,2.9412e-04,0.25
+3_seg,geologic,narrow,Shumagin,"Shumagin (geologic, narrow)",4826,M4,8.35,2.9412e-04,0.25
+3_seg,geologic,narrow,Sanak,"Sanak (geologic, narrow)",4827,M1,8.25,1.0010e-03,0.25
+3_seg,geologic,narrow,Sanak,"Sanak (geologic, narrow)",4827,M2,8.46,1.0010e-03,0.25
+3_seg,geologic,narrow,Sanak,"Sanak (geologic, narrow)",4827,M3,8.21,1.0010e-03,0.25
+3_seg,geologic,narrow,Sanak,"Sanak (geologic, narrow)",4827,M4,8.45,1.0010e-03,0.25
+3_seg,geologic,narrow,Fox Islands,"Fox Islands (geologic, narrow)",4828,M1,8.37,3.0960e-03,0.25
+3_seg,geologic,narrow,Fox Islands,"Fox Islands (geologic, narrow)",4828,M2,8.6,3.0960e-03,0.25
+3_seg,geologic,narrow,Fox Islands,"Fox Islands (geologic, narrow)",4828,M3,8.31,3.0960e-03,0.25
+3_seg,geologic,narrow,Fox Islands,"Fox Islands (geologic, narrow)",4828,M4,8.57,3.0960e-03,0.25
+3_seg,geologic,narrow,Fox - Andreanof - Adak,"Fox - Andreanof - Adak (geologic, narrow)",4828-4829-4830,M1,8.76,1.6667e-03,0.25
+3_seg,geologic,narrow,Fox - Andreanof - Adak,"Fox - Andreanof - Adak (geologic, narrow)",4828-4829-4830,M2,9.05,1.6667e-03,0.25
+3_seg,geologic,narrow,Fox - Andreanof - Adak,"Fox - Andreanof - Adak (geologic, narrow)",4828-4829-4830,M3,8.64,1.6667e-03,0.25
+3_seg,geologic,narrow,Fox - Andreanof - Adak,"Fox - Andreanof - Adak (geologic, narrow)",4828-4829-4830,M4,8.97,1.6667e-03,0.25
+3_seg,geologic,narrow,Andreanof,"Andreanof (geologic, narrow)",4829,M1,8.25,1.6667e-03,0.25
+3_seg,geologic,narrow,Andreanof,"Andreanof (geologic, narrow)",4829,M2,8.46,1.6667e-03,0.25
+3_seg,geologic,narrow,Andreanof,"Andreanof (geologic, narrow)",4829,M3,8.21,1.6667e-03,0.25
+3_seg,geologic,narrow,Andreanof,"Andreanof (geologic, narrow)",4829,M4,8.46,1.6667e-03,0.25
+3_seg,geologic,narrow,Andreanof - Adak - Amchitka,"Andreanof - Adak - Amchitka (geologic, narrow)",4829-4830-4831,M1,8.68,1.6667e-03,0.25
+3_seg,geologic,narrow,Andreanof - Adak - Amchitka,"Andreanof - Adak - Amchitka (geologic, narrow)",4829-4830-4831,M2,8.96,1.6667e-03,0.25
+3_seg,geologic,narrow,Andreanof - Adak - Amchitka,"Andreanof - Adak - Amchitka (geologic, narrow)",4829-4830-4831,M3,8.57,1.6667e-03,0.25
+3_seg,geologic,narrow,Andreanof - Adak - Amchitka,"Andreanof - Adak - Amchitka (geologic, narrow)",4829-4830-4831,M4,8.88,1.6667e-03,0.25
+3_seg,geologic,narrow,Adak - Amchitka - Attu,"Adak - Amchitka - Attu (geologic, narrow)",4830-4831-4832,M1,8.68,1.6667e-03,0.25
+3_seg,geologic,narrow,Adak - Amchitka - Attu,"Adak - Amchitka - Attu (geologic, narrow)",4830-4831-4832,M2,8.95,1.6667e-03,0.25
+3_seg,geologic,narrow,Adak - Amchitka - Attu,"Adak - Amchitka - Attu (geologic, narrow)",4830-4831-4832,M3,8.57,1.6667e-03,0.25
+3_seg,geologic,narrow,Adak - Amchitka - Attu,"Adak - Amchitka - Attu (geologic, narrow)",4830-4831-4832,M4,8.88,1.6667e-03,0.25
+3_seg,geologic,narrow,Attu,"Attu (geologic, narrow)",4832,M1,8.24,1.6667e-03,0.25
+3_seg,geologic,narrow,Attu,"Attu (geologic, narrow)",4832,M2,8.45,1.6667e-03,0.25
+3_seg,geologic,narrow,Attu,"Attu (geologic, narrow)",4832,M3,8.2,1.6667e-03,0.25
+3_seg,geologic,narrow,Attu,"Attu (geologic, narrow)",4832,M4,8.44,1.6667e-03,0.25
+3_seg,geologic,narrow,Amchitka - Attu - Komandorski,"Amchitka - Attu - Komandorski (geologic, narrow)",4831-4832-4833,M1,8.69,1.6667e-03,0.25
+3_seg,geologic,narrow,Amchitka - Attu - Komandorski,"Amchitka - Attu - Komandorski (geologic, narrow)",4831-4832-4833,M2,8.97,1.6667e-03,0.25
+3_seg,geologic,narrow,Amchitka - Attu - Komandorski,"Amchitka - Attu - Komandorski (geologic, narrow)",4831-4832-4833,M3,8.58,1.6667e-03,0.25
+3_seg,geologic,narrow,Amchitka - Attu - Komandorski,"Amchitka - Attu - Komandorski (geologic, narrow)",4831-4832-4833,M4,8.89,1.6667e-03,0.25
+3_seg,geologic,narrow,Komandorski,"Komandorski (geologic, narrow)",4833,M1,8.26,3.3333e-03,0.25
+3_seg,geologic,narrow,Komandorski,"Komandorski (geologic, narrow)",4833,M2,8.47,3.3333e-03,0.25
+3_seg,geologic,narrow,Komandorski,"Komandorski (geologic, narrow)",4833,M3,8.22,3.3333e-03,0.25
+3_seg,geologic,narrow,Komandorski,"Komandorski (geologic, narrow)",4833,M4,8.46,3.3333e-03,0.25
+3_seg,geologic,wide,Yakataga,"Yakataga (geologic, wide)",4840,M1,7.82,1.3210e-03,0.25
+3_seg,geologic,wide,Yakataga,"Yakataga (geologic, wide)",4840,M2,7.95,1.3210e-03,0.25
+3_seg,geologic,wide,Yakataga,"Yakataga (geologic, wide)",4840,M3,7.84,1.3210e-03,0.25
+3_seg,geologic,wide,Yakataga,"Yakataga (geologic, wide)",4840,M4,8.02,1.3210e-03,0.25
+3_seg,geologic,wide,Prince William Sound,"Prince William Sound (geologic, wide)",4841,M1,8.76,5.4975e-04,0.25
+3_seg,geologic,wide,Prince William Sound,"Prince William Sound (geologic, wide)",4841,M2,9.05,5.4975e-04,0.25
+3_seg,geologic,wide,Prince William Sound,"Prince William Sound (geologic, wide)",4841,M3,8.64,5.4975e-04,0.25
+3_seg,geologic,wide,Prince William Sound,"Prince William Sound (geologic, wide)",4841,M4,8.96,5.4975e-04,0.25
+3_seg,geologic,wide,PWS - Kenai - Barren - Kodiak,"PWS - Kenai - Barren - Kodiak (geologic, wide)",4841-4842-4843-4844,M1,9.11,1.1338e-03,0.25
+3_seg,geologic,wide,PWS - Kenai - Barren - Kodiak,"PWS - Kenai - Barren - Kodiak (geologic, wide)",4841-4842-4843-4844,M2,9.4,1.1338e-03,0.25
+3_seg,geologic,wide,PWS - Kenai - Barren - Kodiak,"PWS - Kenai - Barren - Kodiak (geologic, wide)",4841-4842-4843-4844,M3,8.94,1.1338e-03,0.25
+3_seg,geologic,wide,PWS - Kenai - Barren - Kodiak,"PWS - Kenai - Barren - Kodiak (geologic, wide)",4841-4842-4843-4844,M4,9.32,1.1338e-03,0.25
+3_seg,geologic,wide,Kenai - Barren - Kodiak - Semidi,"Kenai - Barren - Kodiak - Semidi (geologic, wide)",4842-4843-4844-4845,M1,8.96,1.1338e-03,0.25
+3_seg,geologic,wide,Kenai - Barren - Kodiak - Semidi,"Kenai - Barren - Kodiak - Semidi (geologic, wide)",4842-4843-4844-4845,M2,9.29,1.1338e-03,0.25
+3_seg,geologic,wide,Kenai - Barren - Kodiak - Semidi,"Kenai - Barren - Kodiak - Semidi (geologic, wide)",4842-4843-4844-4845,M3,8.81,1.1338e-03,0.25
+3_seg,geologic,wide,Kenai - Barren - Kodiak - Semidi,"Kenai - Barren - Kodiak - Semidi (geologic, wide)",4842-4843-4844-4845,M4,9.17,1.1338e-03,0.25
+3_seg,geologic,wide,Kodiak,"Kodiak (geologic, wide)",4844,M1,8.53,3.7092e-04,0.25
+3_seg,geologic,wide,Kodiak,"Kodiak (geologic, wide)",4844,M2,8.78,3.7092e-04,0.25
+3_seg,geologic,wide,Kodiak,"Kodiak (geologic, wide)",4844,M3,8.44,3.7092e-04,0.25
+3_seg,geologic,wide,Kodiak,"Kodiak (geologic, wide)",4844,M4,8.73,3.7092e-04,0.25
+3_seg,geologic,wide,Semidi,"Semidi (geologic, wide)",4845,M1,8.3,3.3670e-03,0.25
+3_seg,geologic,wide,Semidi,"Semidi (geologic, wide)",4845,M2,8.51,3.3670e-03,0.25
+3_seg,geologic,wide,Semidi,"Semidi (geologic, wide)",4845,M3,8.25,3.3670e-03,0.25
+3_seg,geologic,wide,Semidi,"Semidi (geologic, wide)",4845,M4,8.5,3.3670e-03,0.25
+3_seg,geologic,wide,Shumagin,"Shumagin (geologic, wide)",4846,M1,8.15,2.9412e-04,0.25
+3_seg,geologic,wide,Shumagin,"Shumagin (geologic, wide)",4846,M2,8.34,2.9412e-04,0.25
+3_seg,geologic,wide,Shumagin,"Shumagin (geologic, wide)",4846,M3,8.12,2.9412e-04,0.25
+3_seg,geologic,wide,Shumagin,"Shumagin (geologic, wide)",4846,M4,8.35,2.9412e-04,0.25
+3_seg,geologic,wide,Sanak,"Sanak (geologic, wide)",4847,M1,8.25,1.0010e-03,0.25
+3_seg,geologic,wide,Sanak,"Sanak (geologic, wide)",4847,M2,8.46,1.0010e-03,0.25
+3_seg,geologic,wide,Sanak,"Sanak (geologic, wide)",4847,M3,8.21,1.0010e-03,0.25
+3_seg,geologic,wide,Sanak,"Sanak (geologic, wide)",4847,M4,8.45,1.0010e-03,0.25
+3_seg,geologic,wide,Fox Islands,"Fox Islands (geologic, wide)",4848,M1,8.37,3.0960e-03,0.25
+3_seg,geologic,wide,Fox Islands,"Fox Islands (geologic, wide)",4848,M2,8.6,3.0960e-03,0.25
+3_seg,geologic,wide,Fox Islands,"Fox Islands (geologic, wide)",4848,M3,8.31,3.0960e-03,0.25
+3_seg,geologic,wide,Fox Islands,"Fox Islands (geologic, wide)",4848,M4,8.57,3.0960e-03,0.25
+3_seg,geologic,wide,Fox - Andreanof - Adak,"Fox - Andreanof - Adak (geologic, wide)",4848-4849-4850,M1,8.76,1.6667e-03,0.25
+3_seg,geologic,wide,Fox - Andreanof - Adak,"Fox - Andreanof - Adak (geologic, wide)",4848-4849-4850,M2,9.05,1.6667e-03,0.25
+3_seg,geologic,wide,Fox - Andreanof - Adak,"Fox - Andreanof - Adak (geologic, wide)",4848-4849-4850,M3,8.64,1.6667e-03,0.25
+3_seg,geologic,wide,Fox - Andreanof - Adak,"Fox - Andreanof - Adak (geologic, wide)",4848-4849-4850,M4,8.97,1.6667e-03,0.25
+3_seg,geologic,wide,Andreanof,"Andreanof (geologic, wide)",4849,M1,8.25,1.6667e-03,0.25
+3_seg,geologic,wide,Andreanof,"Andreanof (geologic, wide)",4849,M2,8.46,1.6667e-03,0.25
+3_seg,geologic,wide,Andreanof,"Andreanof (geologic, wide)",4849,M3,8.21,1.6667e-03,0.25
+3_seg,geologic,wide,Andreanof,"Andreanof (geologic, wide)",4849,M4,8.46,1.6667e-03,0.25
+3_seg,geologic,wide,Andreanof - Adak - Amchitka,"Andreanof - Adak - Amchitka (geologic, wide)",4849-4850-4851,M1,8.68,1.6667e-03,0.25
+3_seg,geologic,wide,Andreanof - Adak - Amchitka,"Andreanof - Adak - Amchitka (geologic, wide)",4849-4850-4851,M2,8.96,1.6667e-03,0.25
+3_seg,geologic,wide,Andreanof - Adak - Amchitka,"Andreanof - Adak - Amchitka (geologic, wide)",4849-4850-4851,M3,8.57,1.6667e-03,0.25
+3_seg,geologic,wide,Andreanof - Adak - Amchitka,"Andreanof - Adak - Amchitka (geologic, wide)",4849-4850-4851,M4,8.88,1.6667e-03,0.25
+3_seg,geologic,wide,Adak - Amchitka - Attu,"Adak - Amchitka - Attu (geologic, wide)",4850-4851-4852,M1,8.68,1.6667e-03,0.25
+3_seg,geologic,wide,Adak - Amchitka - Attu,"Adak - Amchitka - Attu (geologic, wide)",4850-4851-4852,M2,8.95,1.6667e-03,0.25
+3_seg,geologic,wide,Adak - Amchitka - Attu,"Adak - Amchitka - Attu (geologic, wide)",4850-4851-4852,M3,8.57,1.6667e-03,0.25
+3_seg,geologic,wide,Adak - Amchitka - Attu,"Adak - Amchitka - Attu (geologic, wide)",4850-4851-4852,M4,8.88,1.6667e-03,0.25
+3_seg,geologic,wide,Attu,"Attu (geologic, wide)",4852,M1,8.24,1.6667e-03,0.25
+3_seg,geologic,wide,Attu,"Attu (geologic, wide)",4852,M2,8.45,1.6667e-03,0.25
+3_seg,geologic,wide,Attu,"Attu (geologic, wide)",4852,M3,8.2,1.6667e-03,0.25
+3_seg,geologic,wide,Attu,"Attu (geologic, wide)",4852,M4,8.44,1.6667e-03,0.25
+3_seg,geologic,wide,Amchitka - Attu - Komandorski,"Amchitka - Attu - Komandorski (geologic, wide)",4851-4852-4853,M1,8.69,1.6667e-03,0.25
+3_seg,geologic,wide,Amchitka - Attu - Komandorski,"Amchitka - Attu - Komandorski (geologic, wide)",4851-4852-4853,M2,8.97,1.6667e-03,0.25
+3_seg,geologic,wide,Amchitka - Attu - Komandorski,"Amchitka - Attu - Komandorski (geologic, wide)",4851-4852-4853,M3,8.58,1.6667e-03,0.25
+3_seg,geologic,wide,Amchitka - Attu - Komandorski,"Amchitka - Attu - Komandorski (geologic, wide)",4851-4852-4853,M4,8.89,1.6667e-03,0.25
+3_seg,geologic,wide,Komandorski,"Komandorski (geologic, wide)",4853,M1,8.26,3.3333e-03,0.25
+3_seg,geologic,wide,Komandorski,"Komandorski (geologic, wide)",4853,M2,8.47,3.3333e-03,0.25
+3_seg,geologic,wide,Komandorski,"Komandorski (geologic, wide)",4853,M3,8.22,3.3333e-03,0.25
+3_seg,geologic,wide,Komandorski,"Komandorski (geologic, wide)",4853,M4,8.46,3.3333e-03,0.25
