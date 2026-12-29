@@ -29,6 +29,7 @@ examples = [
 
 [dependency-groups]
 dev = [
+    "pre-commit>=4.7.0",
     "ruff>=0.14.10",
 ]
 
