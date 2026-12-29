@@ -11,6 +11,11 @@ own logic. Five source types are supported:
 - **Crustal zones:** five areal sources that represent active shallow crustal shear zones.
 - **Grids:** the gridded seismicity of the crust, slab, and interface (M5-7 and M7-8).
 
+## Documentation
+
+This README.md and the example notebooks, as discussed below, currently serve as the documentation.
+Future updates will include an API on ReadTheDocs.
+
 ## Supported Models
 
 | `FaultModel` value         | Model                 |
